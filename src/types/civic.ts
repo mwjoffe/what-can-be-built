@@ -60,6 +60,8 @@ export interface LookupResult {
   inForce: ZoningFacts | null;
   draftMtsa: DraftMtsaFacts | null;
   envelope: EnvelopeGeometry | null;
+  existingHeightM?: number | null;
+  blockTallestHeightM?: number | null;
   placardText: string;
   citations: Citation[];
   dataTimestamp: string;

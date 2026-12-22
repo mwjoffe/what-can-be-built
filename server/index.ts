@@ -250,6 +250,37 @@ app.get('/api/neighbourhoods', (_req: Request, res: Response) => {
   }
 });
 
+app.get('/api/stations', (_req: Request, res: Response) => {
+  try {
+    const mtsaPath = path.resolve(process.cwd(), 'data', 'mtsa-index.json');
+    if (!fs.existsSync(mtsaPath)) {
+      res.json([]);
+      return;
+    }
+    const raw = JSON.parse(fs.readFileSync(mtsaPath, 'utf8')) as {
+      mtsas?: Array<{
+        id: string;
+        stationName: string;
+        transitLine: string;
+        mtsaType: string;
+        centroid: [number, number];
+      }>;
+    };
+    const stations = (raw.mtsas ?? []).map((m) => ({
+      id: m.id,
+      name: m.stationName,
+      transitLine: m.transitLine,
+      mtsaType: m.mtsaType,
+      coordinates: m.centroid,
+    }));
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.json(stations);
+  } catch (err) {
+    console.error('GET /api/stations error:', err);
+    res.status(500).json({ error: 'Failed to load transit stations.' });
+  }
+});
+
 app.get('/api/neighbourhood/:id', async (req: Request, res: Response) => {
   try {
     const rawId = decodeURIComponent(extractParamString(req.params.id)).trim();

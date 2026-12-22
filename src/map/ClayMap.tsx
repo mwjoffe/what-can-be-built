@@ -10,6 +10,11 @@ import { MapboxOverlay } from '@deck.gl/mapbox';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { LookupResult } from '../types/civic';
+import {
+  type NeighbourhoodLabelDatum,
+  type StationLabelDatum,
+  createEngravedLabelLayers,
+} from './engravedLabelsLayer';
 import { createEnvelopeLayers } from './envelopeLayers';
 import {
   CLAY_SKY_SPEC,
@@ -177,6 +182,82 @@ async function attachOptionalEngravedRoads(
       },
       beforeLayerId
     );
+
+    const textHaloColor = '#EDE8DF';
+    const textInkColor = '#6B6257';
+    const textFont = ['Noto Sans Regular'];
+
+    map.addLayer({
+      id: 'engraved-street-names-major',
+      type: 'symbol',
+      source: 'engraved-roads',
+      'source-layer': 'transportation_name',
+      minzoom: 11.4,
+      filter: ['in', ['get', 'class'], ['literal', ['motorway', 'trunk', 'primary']]],
+      layout: {
+        'symbol-placement': 'line',
+        'text-field': ['coalesce', ['get', 'name_en'], ['get', 'name']],
+        'text-font': textFont,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 11.4, 9.5, 14, 11, 17, 12],
+        'text-letter-spacing': 0.08,
+        'text-max-angle': 32,
+        'symbol-spacing': 320,
+      },
+      paint: {
+        'text-color': textInkColor,
+        'text-halo-color': textHaloColor,
+        'text-halo-width': 1.6,
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], 11.4, 0.35, 12.6, 0.78],
+      },
+    });
+
+    map.addLayer({
+      id: 'engraved-street-names-arterial',
+      type: 'symbol',
+      source: 'engraved-roads',
+      'source-layer': 'transportation_name',
+      minzoom: 13.4,
+      filter: ['in', ['get', 'class'], ['literal', ['secondary', 'tertiary']]],
+      layout: {
+        'symbol-placement': 'line',
+        'text-field': ['coalesce', ['get', 'name_en'], ['get', 'name']],
+        'text-font': textFont,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 13.4, 9.2, 16, 11],
+        'text-letter-spacing': 0.05,
+        'text-max-angle': 30,
+        'symbol-spacing': 260,
+      },
+      paint: {
+        'text-color': '#786F64',
+        'text-halo-color': textHaloColor,
+        'text-halo-width': 1.5,
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], 13.4, 0, 14.2, 0.75],
+      },
+    });
+
+    map.addLayer({
+      id: 'engraved-street-names-minor',
+      type: 'symbol',
+      source: 'engraved-roads',
+      'source-layer': 'transportation_name',
+      minzoom: 15.1,
+      filter: ['in', ['get', 'class'], ['literal', ['minor', 'service']]],
+      layout: {
+        'symbol-placement': 'line',
+        'text-field': ['coalesce', ['get', 'name_en'], ['get', 'name']],
+        'text-font': textFont,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 15.1, 8.8, 17, 10.5],
+        'text-letter-spacing': 0.03,
+        'text-max-angle': 28,
+        'symbol-spacing': 220,
+      },
+      paint: {
+        'text-color': '#857C70',
+        'text-halo-color': textHaloColor,
+        'text-halo-width': 1.4,
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], 15.1, 0, 15.8, 0.72],
+      },
+    });
   } catch {
     // Offline or blocked: keep the clean travertine plinth with zero console noise
   } finally {
@@ -202,6 +283,9 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
 
   const is3DRef = useRef(true);
   const [is3D, setIs3D] = useState(true);
+  const [zoomLevel, setZoomLevel] = useState(TORONTO_INITIAL_VIEW.zoom);
+  const [stations, setStations] = useState<StationLabelDatum[]>([]);
+  const [neighbourhoodLabels, setNeighbourhoodLabels] = useState<NeighbourhoodLabelDatum[]>([]);
   const [tilesReady, setTilesReady] = useState(false);
   const [tileBounds, setTileBounds] = useState<BuildingTileBounds>({
     minZoom: 10,
@@ -249,10 +333,15 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
     map.addControl(overlay as unknown as maplibregl.IControl);
 
     const emitViewState = () => {
+      const z = map.getZoom();
+      setZoomLevel((prev) => {
+        const next = Math.round(z * 4) / 4;
+        return Math.abs(prev - next) >= 0.25 ? next : prev;
+      });
       onViewChangeRef.current?.({
         pitch: map.getPitch(),
         bearing: map.getBearing(),
-        zoom: map.getZoom(),
+        zoom: z,
         is3D: is3DRef.current,
       });
     };
@@ -277,14 +366,47 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
       );
       void loadGeoJsonSource(
         map,
+        'mtsa-walksheds',
+        '/data/mtsa-walksheds.geojson',
+        abortController.signal
+      );
+      void loadGeoJsonSource(
+        map,
         'neighbourhoods',
         '/data/neighbourhoods.geojson',
         abortController.signal
       ).then((fc) => {
         if (fc?.features) {
           neighbourhoodFeaturesRef.current = fc.features;
+          const labels: NeighbourhoodLabelDatum[] = [];
+          for (const f of fc.features) {
+            const props = (f.properties ?? {}) as Record<string, unknown>;
+            const name = typeof props.name === 'string' ? props.name : '';
+            const centroid = props.centroid as [number, number] | undefined;
+            if (name && Array.isArray(centroid) && centroid.length === 2) {
+              labels.push({
+                id: String(props.id ?? name),
+                name,
+                coordinates: [Number(centroid[0]), Number(centroid[1])],
+              });
+            }
+          }
+          if (!abortController.signal.aborted) {
+            setNeighbourhoodLabels(labels);
+          }
         }
       });
+
+      void fetch('/api/stations', { signal: abortController.signal })
+        .then((res) => (res.ok ? res.json() : []))
+        .then((list: StationLabelDatum[]) => {
+          if (!abortController.signal.aborted && Array.isArray(list)) {
+            setStations(list);
+          }
+        })
+        .catch(() => {
+          // Non-fatal
+        });
 
       // Probe server-side MVT building tile metadata for exact minZoom/maxZoom
       void fetch(BUILDINGS_METADATA_URL, { signal: abortController.signal })
@@ -375,7 +497,15 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
     }
 
     const target = selectedResult?.neighbourhood;
-    if (!target) return;
+    if (!target) {
+      if (map.getLayer('mtsa-walkshed-active-fill')) {
+        map.setFilter('mtsa-walkshed-active-fill', ['==', ['get', 'stationName'], '__none__']);
+      }
+      if (map.getLayer('mtsa-walkshed-active-ring')) {
+        map.setFilter('mtsa-walkshed-active-ring', ['==', ['get', 'stationName'], '__none__']);
+      }
+      return;
+    }
 
     const features = neighbourhoodFeaturesRef.current;
     const matchIndex = features.findIndex((f) => {
@@ -402,6 +532,18 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
         { selected: true }
       );
     }
+
+    // Show dashed walkshed ring ONLY for the active MTSA station
+    const activeStation =
+      selectedResult?.draftMtsa?.inMtsa && selectedResult.draftMtsa.stationName
+        ? selectedResult.draftMtsa.stationName
+        : '__none__';
+    if (map.getLayer('mtsa-walkshed-active-fill')) {
+      map.setFilter('mtsa-walkshed-active-fill', ['==', ['get', 'stationName'], activeStation]);
+    }
+    if (map.getLayer('mtsa-walkshed-active-ring')) {
+      map.setFilter('mtsa-walkshed-active-ring', ['==', ['get', 'stationName'], activeStation]);
+    }
   }, [selectedResult]);
 
   // Keep 3D clay buildings layer stable across parcel selections & envelope toggles
@@ -413,12 +555,24 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
     });
   }, [is3D, tilesReady, tileBounds]);
 
-  // Recompute Deck.gl layer stack when buildings/envelope/3D state changes
+  // Recompute Deck.gl layer stack when buildings/envelope/labels/3D state changes
   const deckLayers = useMemo(() => {
     const layers = [];
     if (buildingsLayer) {
       layers.push(buildingsLayer);
     }
+    const activeStationName =
+      selectedResult?.draftMtsa?.inMtsa && selectedResult.draftMtsa.stationName
+        ? selectedResult.draftMtsa.stationName
+        : null;
+    layers.push(
+      ...createEngravedLabelLayers({
+        zoom: zoomLevel,
+        stations,
+        neighbourhoods: neighbourhoodLabels,
+        activeStationName,
+      })
+    );
     layers.push(
       ...createEnvelopeLayers({
         selectedResult,
@@ -428,7 +582,16 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
       })
     );
     return layers;
-  }, [buildingsLayer, selectedResult, showEnvelope, is3D, sunHour]);
+  }, [
+    buildingsLayer,
+    zoomLevel,
+    stations,
+    neighbourhoodLabels,
+    selectedResult,
+    showEnvelope,
+    is3D,
+    sunHour,
+  ]);
 
   // Update persistent LightingEffect in place when sunHour changes (no shadow-map teardown)
   useEffect(() => {

@@ -41,6 +41,7 @@ export function createClayMapStyle(): StyleSpecification {
   return {
     version: 8,
     name: 'Toronto Architectural Clay Maquette',
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
     sources: {
       water: {
         type: 'geojson',
@@ -51,6 +52,10 @@ export function createClayMapStyle(): StyleSpecification {
         data: EMPTY_FEATURE_COLLECTION,
       },
       'transit-lines': {
+        type: 'geojson',
+        data: EMPTY_FEATURE_COLLECTION,
+      },
+      'mtsa-walksheds': {
         type: 'geojson',
         data: EMPTY_FEATURE_COLLECTION,
       },
@@ -261,6 +266,36 @@ export function createClayMapStyle(): StyleSpecification {
             0.65,
             0,
           ],
+        },
+      },
+      {
+        id: 'mtsa-walkshed-active-fill',
+        type: 'fill',
+        source: 'mtsa-walksheds',
+        filter: ['==', ['get', 'stationName'], '__none__'],
+        paint: {
+          'fill-color': CLAY_PALETTE.terracottaHex,
+          'fill-opacity': 0.045,
+        },
+      },
+      {
+        id: 'mtsa-walkshed-active-ring',
+        type: 'line',
+        source: 'mtsa-walksheds',
+        filter: ['==', ['get', 'stationName'], '__none__'],
+        paint: {
+          'line-color': CLAY_PALETTE.terracottaEdgeHex,
+          'line-width': [
+            'interpolate',
+            ['linear'],
+            ['zoom'],
+            11,
+            1.1,
+            15,
+            1.6,
+          ],
+          'line-dasharray': [5, 3],
+          'line-opacity': 0.62,
         },
       },
     ],

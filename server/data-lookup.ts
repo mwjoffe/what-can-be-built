@@ -271,6 +271,38 @@ function findBuildingFootprint(
   };
 }
 
+function findBlockTallestHeightM(lng: number, lat: number): number | null {
+  const db = getBuildingsDb();
+  if (!db) return null;
+
+  // ~120m search radius around the parcel, ignoring anomalous >400m bbox polygons
+  const dLng = 0.00145;
+  const dLat = 0.00105;
+  const maxSpan = 0.0045;
+  try {
+    const row = db
+      .prepare(
+        `SELECT MAX(b.height_m) AS max_h
+         FROM buildings b
+         JOIN buildings_rtree r ON b.id = r.id
+         WHERE r.min_lng <= ? AND r.max_lng >= ?
+           AND r.min_lat <= ? AND r.max_lat >= ?
+           AND (r.max_lng - r.min_lng) < ?
+           AND (r.max_lat - r.min_lat) < ?
+           AND b.height_m > 0 AND b.height_m < 450`
+      )
+      .get(lng + dLng, lng - dLng, lat + dLat, lat - dLat, maxSpan, maxSpan) as
+      | { max_h: number | null }
+      | undefined;
+    if (row && typeof row.max_h === 'number' && Number.isFinite(row.max_h) && row.max_h > 0) {
+      return Math.round(row.max_h);
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 function makeDefaultParcelFootprint(lng: number, lat: number): GeoJSON.Polygon {
   // ~18m x 22m urban lot footprint centered on clicked point
   const dLng = 0.00011;
@@ -600,6 +632,10 @@ export function lookupPoint(lat: number, lng: number): LookupResult {
   const citationKeys = ['zoning_area', 'zoning_height', 'massing_3d', 'neighbourhoods'];
   if (draftMtsa.inMtsa) citationKeys.push('mtsa_delineations');
 
+  const existingHeightM =
+    bldg?.heightM && bldg.heightM > 1 ? Math.round(bldg.heightM) : null;
+  const blockTallestHeightM = findBlockTallestHeightM(lng, lat);
+
   return {
     kind: 'parcel',
     title: inForce?.zoneCode ? `${inForce.zoneLabel} (${inForce.zoneCategory})` : neighbourhood.name,
@@ -609,6 +645,8 @@ export function lookupPoint(lat: number, lng: number): LookupResult {
     inForce,
     draftMtsa,
     envelope,
+    existingHeightM,
+    blockTallestHeightM,
     placardText,
     citations: buildCitations(citationKeys),
     dataTimestamp,

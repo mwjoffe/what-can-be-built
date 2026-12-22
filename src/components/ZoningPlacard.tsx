@@ -213,6 +213,36 @@ export function ZoningPlacard({
                       </dd>
                     </div>
                   )}
+                  {typeof result.existingHeightM === 'number' && result.existingHeightM > 0 && (
+                    <div className="fact-row">
+                      <dt className="fact-key">Height Scale</dt>
+                      <dd className="fact-value tabular-nums">
+                        {(() => {
+                          const steps: string[] = [`${formatNumber(result.existingHeightM, ' m')}`];
+                          if (result.envelope?.inForceHeightM) {
+                            steps.push(formatNumber(result.envelope.inForceHeightM, ' m'));
+                          }
+                          if (
+                            result.envelope?.draftHeightM &&
+                            result.envelope.draftHeightM > (result.envelope.inForceHeightM ?? 0)
+                          ) {
+                            steps.push(formatNumber(result.envelope.draftHeightM, ' m'));
+                          }
+                          return steps.join(' → ');
+                        })()}
+                      </dd>
+                    </div>
+                  )}
+                  {typeof result.blockTallestHeightM === 'number' &&
+                    result.blockTallestHeightM > 0 && (
+                      <div className="fact-row">
+                        <dt className="fact-key">Tallest Nearby</dt>
+                        <dd className="fact-value tabular-nums">
+                          {formatNumber(result.blockTallestHeightM, ' m')} (
+                          {Math.max(1, Math.round(result.blockTallestHeightM / 3.3))} st)
+                        </dd>
+                      </div>
+                    )}
                   {result.inForce.maxHeightM === null && result.inForce.maxStoreys !== null && (
                     <div className="fact-row">
                       <dt className="fact-key">Max Storeys</dt>

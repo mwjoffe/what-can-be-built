@@ -6,6 +6,7 @@ import {
 } from './api/client';
 import { ExhibitToast } from './components/ExhibitToast';
 import { MapControls } from './components/MapControls';
+import { ScaleBar } from './components/ScaleBar';
 import { SearchBar } from './components/SearchBar';
 import { ZoningPlacard } from './components/ZoningPlacard';
 import { ClayMap, type ClayMapHandle } from './map/ClayMap';
@@ -27,7 +28,8 @@ export function App() {
 
   const [neighbourhoods, setNeighbourhoods] = useState<NeighbourhoodSummary[]>([]);
   const [is3D, setIs3D] = useState(true);
-  const [bearing, setBearing] = useState(-18);
+  const [bearing, setBearing] = useState(-16);
+  const [zoom, setZoom] = useState(13.05);
 
   const [exhibitMode, setExhibitMode] = useState(false);
   const [showExhibitToast, setShowExhibitToast] = useState(false);
@@ -176,6 +178,7 @@ export function App() {
     (state: { pitch: number; bearing: number; zoom: number; is3D: boolean }) => {
       setIs3D(state.is3D);
       setBearing(state.bearing);
+      setZoom(state.zoom);
     },
     [],
   );
@@ -236,6 +239,8 @@ export function App() {
           bearing={bearing}
           onResetNorth={handleResetNorth}
         />
+
+        <ScaleBar zoom={zoom} hidden={exhibitMode} />
       </div>
 
       <ExhibitToast visible={showExhibitToast} />

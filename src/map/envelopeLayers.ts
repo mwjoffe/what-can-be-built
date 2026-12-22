@@ -1,5 +1,5 @@
 import type { Layer } from '@deck.gl/core';
-import { PolygonLayer, ScatterplotLayer } from '@deck.gl/layers';
+import { PolygonLayer, ScatterplotLayer, TextLayer } from '@deck.gl/layers';
 import type { LookupResult } from '../types/civic';
 import { CLAY_PALETTE, ENVELOPE_MATERIAL } from './palette';
 import { getTorontoShadowVector } from './sunLight';
@@ -224,6 +224,60 @@ export function createEnvelopeLayers(options: {
         getElevation: (d) => d.height,
         getFillColor: CLAY_PALETTE.draftFill,
         getLineColor: CLAY_PALETTE.draftWireframe,
+      })
+    );
+  }
+
+  // 5. Quiet architectural dimension callouts on the 3D volume (no boxes/cards)
+  const callouts: Array<{
+    position: [number, number, number];
+    text: string;
+    isDraft: boolean;
+  }> = [];
+
+  // Offset slightly east of the envelope center so the leader clears the wireframe
+  const labelLng = envelope.center[0] + 0.00022;
+  const labelLat = envelope.center[1];
+
+  if (inForceHeight > 0.5) {
+    callouts.push({
+      position: [labelLng, labelLat, baseZ + inForceHeight],
+      text: `${Math.round(inForceHeight)} m in-force`,
+      isDraft: false,
+    });
+  }
+  if (draftHeight !== null && draftHeight > inForceHeight + 1.5) {
+    callouts.push({
+      position: [labelLng, labelLat, baseZ + draftHeight],
+      text: `${Math.round(draftHeight)} m draft`,
+      isDraft: true,
+    });
+  }
+
+  if (callouts.length > 0) {
+    layers.push(
+      new TextLayer<{
+        position: [number, number, number];
+        text: string;
+        isDraft: boolean;
+      }>({
+        id: 'permitted-envelope-callouts',
+        data: callouts,
+        pickable: false,
+        getPosition: (d) => d.position,
+        getText: (d) => d.text,
+        getSize: 10.5,
+        getColor: (d) =>
+          d.isDraft ? [158, 63, 29, 235] : [82, 68, 56, 240],
+        getTextAnchor: 'start',
+        getAlignmentBaseline: 'center',
+        getPixelOffset: [8, 0],
+        fontFamily: 'Inter, "IBM Plex Sans", -apple-system, sans-serif',
+        fontWeight: 600,
+        fontSettings: { sdf: true },
+        outlineWidth: 3,
+        outlineColor: [250, 249, 247, 235],
+        characterSet: 'auto',
       })
     );
   }

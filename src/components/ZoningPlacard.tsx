@@ -114,9 +114,15 @@ export function ZoningPlacard({
       result.envelope.draftHeightM !== null &&
       result.envelope.draftHeightM > result.envelope.inForceHeightM;
     if (hasDraft && result.envelope.draftHeightM !== null) {
+      const upperIsZba =
+        Boolean(result.zbaAmendment?.heightM) &&
+        (!result.draftMtsa?.inMtsa ||
+          (result.zbaAmendment?.heightM ?? 0) > (result.draftMtsa?.draftMaxHeightM ?? 0));
       const draftSt =
-        result.draftMtsa?.draftMaxStoreys ??
-        Math.max(1, Math.round((result.envelope.draftHeightM - 1.4) / 3.1));
+        upperIsZba && result.zbaAmendment?.storeys
+          ? result.zbaAmendment.storeys
+          : result.draftMtsa?.draftMaxStoreys ??
+            Math.max(1, Math.round((result.envelope.draftHeightM - 1.4) / 3.1));
       return (
         <>
           <span
@@ -130,7 +136,7 @@ export function ZoningPlacard({
               verticalAlign: 'middle',
             }}
           />
-          {`In-force ${inForce} (${inForceSt} st)`}
+          {`Base ${inForce} (${inForceSt} st)`}
           <span style={{ margin: '0 5px', opacity: 0.5 }}>·</span>
           <span
             style={{
@@ -144,7 +150,7 @@ export function ZoningPlacard({
               verticalAlign: 'middle',
             }}
           />
-          {`Draft ${formatNumber(result.envelope.draftHeightM, ' m')} (${draftSt} st)`}
+          {`${upperIsZba ? 'Amendment' : 'Draft'} ${formatNumber(result.envelope.draftHeightM, ' m')} (${draftSt} st)`}
         </>
       );
     }

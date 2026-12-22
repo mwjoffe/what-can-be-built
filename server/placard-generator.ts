@@ -246,7 +246,18 @@ function buildParcelPlacard(
       const exceptionClause = zoning.facts.exceptionNumber
         ? `; site-specific exception ${formatExceptionCode(zoning.facts.exceptionNumber)} may modify these limits`
         : '';
-      sentences.push(`In-force rules permit ${joined}${exceptionClause}.`);
+      if (
+        input.zbaAmendment &&
+        zoning.facts.maxHeightM !== null &&
+        input.zbaAmendment.heightM !== null &&
+        input.zbaAmendment.heightM > zoning.facts.maxHeightM + 1.5
+      ) {
+        sentences.push(
+          `The older base zoning overlay still lists ${joined}${exceptionClause}, which is lower than the site-specific amendment below.`
+        );
+      } else {
+        sentences.push(`In-force rules permit ${joined}${exceptionClause}.`);
+      }
       if (
         typeof input.existingHeightM === 'number' &&
         zoning.facts.maxHeightM !== null &&

@@ -244,12 +244,18 @@ export function createEnvelopeLayers(options: {
       ? Math.round(selectedResult.existingHeightM)
       : null;
 
+  const upperIsZba =
+    Boolean(selectedResult.zbaAmendment?.heightM) &&
+    (!selectedResult.draftMtsa?.inMtsa ||
+      (selectedResult.zbaAmendment?.heightM ?? 0) >
+        (selectedResult.draftMtsa?.draftMaxHeightM ?? 0));
+
   const inForceSt = Math.max(1, Math.round(inForceHeight / 3.3));
   if (inForceHeight > 0.5) {
     const labelText =
       existingH !== null && existingH > inForceHeight + 2
         ? `${Math.round(inForceHeight)} m (${inForceSt} st) base · built ${existingH} m`
-        : `${Math.round(inForceHeight)} m (${inForceSt} st) in-force`;
+        : `${Math.round(inForceHeight)} m (${inForceSt} st) ${upperIsZba ? 'base' : 'in-force'}`;
     callouts.push({
       position: [labelLng, labelLat, baseZ + inForceHeight],
       text: labelText,
@@ -258,13 +264,15 @@ export function createEnvelopeLayers(options: {
   }
   if (draftHeight !== null && draftHeight > inForceHeight + 1.5) {
     const draftSt =
-      selectedResult.draftMtsa?.draftMaxStoreys &&
-      Math.abs((selectedResult.draftMtsa.draftMaxHeightM ?? 0) - draftHeight) < 3
-        ? selectedResult.draftMtsa.draftMaxStoreys
-        : Math.max(1, Math.round((draftHeight - 1.4) / 3.1));
+      upperIsZba && selectedResult.zbaAmendment?.storeys
+        ? selectedResult.zbaAmendment.storeys
+        : selectedResult.draftMtsa?.draftMaxStoreys &&
+            Math.abs((selectedResult.draftMtsa.draftMaxHeightM ?? 0) - draftHeight) < 3
+          ? selectedResult.draftMtsa.draftMaxStoreys
+          : Math.max(1, Math.round((draftHeight - 1.4) / 3.1));
     callouts.push({
       position: [labelLng, labelLat, baseZ + draftHeight],
-      text: `${Math.round(draftHeight)} m (${draftSt} st) draft`,
+      text: `${Math.round(draftHeight)} m (${draftSt} st) ${upperIsZba ? 'amendment' : 'draft'}`,
       isDraft: true,
     });
   }

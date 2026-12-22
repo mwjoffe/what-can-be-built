@@ -22,7 +22,7 @@
     "@turf/distance": "^7.2.0",
     "@turf/helpers": "^7.2.0",
     "@types/geojson": "^7946.0.16",
-    "better-sqlite3": "^11.8.1",
+    "better-sqlite3": "^13.2.0",
     "cors": "^2.8.5",
     "express": "^4.21.2",
     "maplibre-gl": "^5.1.0",
@@ -31,7 +31,7 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/better-sqlite3": "^7.6.13",
+    "@types/better-sqlite3": "^9.6.0",
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
     "@types/react": "^19.0.0",

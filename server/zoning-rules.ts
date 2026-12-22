@@ -847,6 +847,47 @@ export function buildDraftMtsaFacts(
     };
   }
 
+  // Low-rise Residential ("Neighbourhoods": R, RD, RS, RT, RM) inside an MTSA/PMTSA
+  // do NOT receive automatic station-core tower heights. Area-wide minimum FSI is
+  // measured across the entire walkshed and concentrated on CR/Mixed-Use/RA corridors.
+  const zoneCat = (zoning.facts.zoneCategory || '').toUpperCase();
+  const isLowRiseResidential =
+    zoneCat === 'R' ||
+    zoneCat === 'RD' ||
+    zoneCat === 'RS' ||
+    zoneCat === 'RT' ||
+    zoneCat === 'RM';
+  if (isLowRiseResidential) {
+    return {
+      inMtsa: true,
+      stationName,
+      transitLine,
+      mtsaType,
+      draftMinFsi,
+      draftMaxHeightM: null,
+      draftMaxStoreys: null,
+      effectiveStatus: `${mtsaType} walkshed (low-rise Neighbourhoods)`,
+      summaryNote: `Inside the ${stationName} ${mtsaType} walkshed (area-wide ${draftMinFsi ? `${draftMinFsi} FSI` : 'density'} target), but low-rise Residential (${zoneCat}) lots do not automatically receive station-core tower heights. Intensification is focused along Mixed Use corridors, Avenues, and apartment sites; individual house lots remain governed by By-law 569-2013 low-rise standards unless amended.`,
+    };
+  }
+
+  // Employment zones (E, EL, EH, EO) require an Official Plan conversion before residential towers apply.
+  const isEmploymentZone =
+    zoneCat === 'E' || zoneCat === 'EL' || zoneCat === 'EH' || zoneCat === 'EO';
+  if (isEmploymentZone) {
+    return {
+      inMtsa: true,
+      stationName,
+      transitLine,
+      mtsaType,
+      draftMinFsi,
+      draftMaxHeightM: null,
+      draftMaxStoreys: null,
+      effectiveStatus: `${mtsaType} walkshed (Employment Area)`,
+      summaryNote: `Inside the ${stationName} ${mtsaType} walkshed, but Employment (${zoneCat}) lands generally restrict residential uses unless redesignated through an Official Plan conversion.`,
+    };
+  }
+
   let draftMaxHeightM: number | null = null;
   let draftMaxStoreys: number | null = null;
   let heightIsDerivedFromFsi = false;

@@ -335,9 +335,20 @@ function buildParcelPlacard(
         `Within the ${stationClean} ${typeLabel} walkshed${lineClause}, draft transit-area policy sets a minimum density target of ${formatNumber(draftMtsa.draftMinFsi)} FSI and an envelope up to approximately ${formatNumber(draftMtsa.draftMaxHeightM)} m [${mtsaCiteId}].`
       );
     } else if (draftMtsa.draftMinFsi !== null) {
-      sentences.push(
-        `Within the ${stationClean} ${typeLabel} walkshed${lineClause}, draft transit-area policy establishes a minimum density target of ${formatNumber(draftMtsa.draftMinFsi)} FSI [${mtsaCiteId}].`
-      );
+      const cat = (zoning?.facts.zoneCategory || '').toUpperCase();
+      if (['R', 'RD', 'RS', 'RT', 'RM'].includes(cat)) {
+        sentences.push(
+          `Although this lot sits inside the ${stationClean} ${typeLabel} walkshed${lineClause} (area-wide ${formatNumber(draftMtsa.draftMinFsi)} FSI target), low-rise Residential (${cat}) Neighbourhoods do not receive automatic tower heights; intensification is focused along Mixed Use corridors and station cores [${mtsaCiteId}].`
+        );
+      } else if (['E', 'EL', 'EH', 'EO'].includes(cat)) {
+        sentences.push(
+          `Although this lot sits inside the ${stationClean} ${typeLabel} walkshed${lineClause} (area-wide ${formatNumber(draftMtsa.draftMinFsi)} FSI target), Employment (${cat}) lands restrict residential intensification without an Official Plan conversion [${mtsaCiteId}].`
+        );
+      } else {
+        sentences.push(
+          `Within the ${stationClean} ${typeLabel} walkshed${lineClause}, draft transit-area policy establishes an area-wide minimum density target of ${formatNumber(draftMtsa.draftMinFsi)} FSI [${mtsaCiteId}].`
+        );
+      }
     } else if (hasDraftHeight && draftMtsa.draftMaxHeightM !== null) {
       sentences.push(
         `Within the ${stationClean} ${typeLabel} walkshed${lineClause}, draft transit-area policy contemplates an envelope up to approximately ${formatNumber(draftMtsa.draftMaxHeightM)} m [${mtsaCiteId}].`

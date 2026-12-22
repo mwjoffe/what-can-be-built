@@ -1,0 +1,4133 @@
+[
+  {
+    "id": "129",
+    "name": "Agincourt North",
+    "areaCode": "129",
+    "centroid": [
+      -79.26671,
+      43.80544
+    ],
+    "bbox": [
+      -79.29127,
+      43.78907,
+      -79.24213,
+      43.81901
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "RS",
+      "EH"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "128",
+    "name": "Agincourt South-Malvern West",
+    "areaCode": "128",
+    "centroid": [
+      -79.26561,
+      43.78866
+    ],
+    "bbox": [
+      -79.29171,
+      43.77501,
+      -79.23529,
+      43.80375
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "RS",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Agincourt"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "020",
+    "name": "Alderwood",
+    "areaCode": "020",
+    "centroid": [
+      -79.54161,
+      43.60494
+    ],
+    "bbox": [
+      -79.55978,
+      43.59022,
+      -79.52499,
+      43.61715
+    ],
+    "dominantZones": [
+      "RM",
+      "E",
+      "RD",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "095",
+    "name": "Annex",
+    "areaCode": "095",
+    "centroid": [
+      -79.404,
+      43.67159
+    ],
+    "bbox": [
+      -79.42185,
+      43.66358,
+      -79.38679,
+      43.68108
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Bathurst",
+      "Bay",
+      "Bloor-Yonge",
+      "Christie",
+      "Dupont",
+      "Museum",
+      "Rosedale",
+      "Spadina",
+      "St George",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "153",
+    "name": "Avondale",
+    "areaCode": "153",
+    "centroid": [
+      -79.40084,
+      43.76096
+    ],
+    "bbox": [
+      -79.41094,
+      43.75362,
+      -79.38715,
+      43.76659
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "OR",
+      "RT"
+    ],
+    "mtsaStations": [
+      "Bayview",
+      "Sheppard-Yonge"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "042",
+    "name": "Banbury-Don Mills",
+    "areaCode": "042",
+    "centroid": [
+      -79.34972,
+      43.73766
+    ],
+    "bbox": [
+      -79.38267,
+      43.71623,
+      -79.31867,
+      43.7565
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RA"
+    ],
+    "mtsaStations": [
+      "Aga Khan Park & Museum",
+      "Flemingdon Park",
+      "Sunnybrook Park",
+      "Wynford"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "034",
+    "name": "Bathurst Manor",
+    "areaCode": "034",
+    "centroid": [
+      -79.45606,
+      43.76481
+    ],
+    "bbox": [
+      -79.47018,
+      43.75038,
+      -79.43002,
+      43.78792
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OR",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Sheppard West"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "169",
+    "name": "Bay-Cloverhill",
+    "areaCode": "169",
+    "centroid": [
+      -79.38895,
+      43.6649
+    ],
+    "bbox": [
+      -79.39414,
+      43.65986,
+      -79.38311,
+      43.67023
+    ],
+    "dominantZones": [
+      "CR",
+      "R",
+      "O"
+    ],
+    "mtsaStations": [
+      "Bay",
+      "Bloor-Yonge",
+      "College",
+      "Dundas",
+      "Museum",
+      "Queens Park",
+      "St Patrick",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "052",
+    "name": "Bayview Village",
+    "areaCode": "052",
+    "centroid": [
+      -79.37712,
+      43.77636
+    ],
+    "bbox": [
+      -79.39215,
+      43.76331,
+      -79.35966,
+      43.79006
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Bayview",
+      "Bessarion",
+      "Leslie"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "049",
+    "name": "Bayview Woods-Steeles",
+    "areaCode": "049",
+    "centroid": [
+      -79.38212,
+      43.7968
+    ],
+    "bbox": [
+      -79.39623,
+      43.78501,
+      -79.36807,
+      43.80865
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RM",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "039",
+    "name": "Bedford Park-Nortown",
+    "areaCode": "039",
+    "centroid": [
+      -79.42023,
+      43.73149
+    ],
+    "bbox": [
+      -79.43371,
+      43.70829,
+      -79.40493,
+      43.75362
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "CR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "York Mills"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "112",
+    "name": "Beechborough-Greenbrook",
+    "areaCode": "112",
+    "centroid": [
+      -79.47947,
+      43.69322
+    ],
+    "bbox": [
+      -79.49798,
+      43.68746,
+      -79.46462,
+      43.69967
+    ],
+    "dominantZones": [
+      "RM",
+      "RD",
+      "EH",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Caledonia",
+      "Keelesdale"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "157",
+    "name": "Bendale South",
+    "areaCode": "157",
+    "centroid": [
+      -79.25244,
+      43.74865
+    ],
+    "bbox": [
+      -79.26828,
+      43.7417,
+      -79.23758,
+      43.756
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "156",
+    "name": "Bendale-Glen Andrew",
+    "areaCode": "156",
+    "centroid": [
+      -79.25997,
+      43.76643
+    ],
+    "bbox": [
+      -79.27478,
+      43.75152,
+      -79.24542,
+      43.78122
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "UT",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "122",
+    "name": "Birchcliffe-Cliffside",
+    "areaCode": "122",
+    "centroid": [
+      -79.26509,
+      43.69468
+    ],
+    "bbox": [
+      -79.28755,
+      43.67106,
+      -79.24404,
+      43.71876
+    ],
+    "dominantZones": [
+      "RD",
+      "RS",
+      "ON",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "024",
+    "name": "Black Creek",
+    "areaCode": "024",
+    "centroid": [
+      -79.52198,
+      43.76489
+    ],
+    "bbox": [
+      -79.53488,
+      43.75451,
+      -79.50488,
+      43.77547
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "RAC",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Driftwood",
+      "Jane and Finch",
+      "Norfinch Oakdale",
+      "Pioneer Village",
+      "Tobermory"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "069",
+    "name": "Blake-Jones",
+    "areaCode": "069",
+    "centroid": [
+      -79.33739,
+      43.67617
+    ],
+    "bbox": [
+      -79.34484,
+      43.66921,
+      -79.32967,
+      43.68148
+    ],
+    "dominantZones": [
+      "R",
+      "UT",
+      "CR",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Donlands",
+      "Greenwood",
+      "Pape"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "108",
+    "name": "Briar Hill-Belgravia",
+    "areaCode": "108",
+    "centroid": [
+      -79.45287,
+      43.69902
+    ],
+    "bbox": [
+      -79.4671,
+      43.69216,
+      -79.43883,
+      43.70561
+    ],
+    "dominantZones": [
+      "RM",
+      "CR",
+      "RAC",
+      "O"
+    ],
+    "mtsaStations": [
+      "Caledonia",
+      "Eglinton West",
+      "Fairbank",
+      "Oakwood"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "041",
+    "name": "Bridle Path-Sunnybrook-York Mills",
+    "areaCode": "041",
+    "centroid": [
+      -79.3789,
+      43.73101
+    ],
+    "bbox": [
+      -79.4065,
+      43.71135,
+      -79.34986,
+      43.74881
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OR",
+      "OG"
+    ],
+    "mtsaStations": [
+      "Leaside",
+      "Mount Pleasant",
+      "Sunnybrook Park",
+      "York Mills"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "057",
+    "name": "Broadview North",
+    "areaCode": "057",
+    "centroid": [
+      -79.35563,
+      43.68883
+    ],
+    "bbox": [
+      -79.36637,
+      43.6792,
+      -79.34627,
+      43.69941
+    ],
+    "dominantZones": [
+      "ON",
+      "RD",
+      "RS",
+      "RAC"
+    ],
+    "mtsaStations": [
+      "Broadview",
+      "Cosburn",
+      "Pape"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "030",
+    "name": "Brookhaven-Amesbury",
+    "areaCode": "030",
+    "centroid": [
+      -79.48559,
+      43.70133
+    ],
+    "bbox": [
+      -79.50825,
+      43.69298,
+      -79.4671,
+      43.7108
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "ON",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "071",
+    "name": "Cabbagetown-South St.James Town",
+    "areaCode": "071",
+    "centroid": [
+      -79.36611,
+      43.66765
+    ],
+    "bbox": [
+      -79.37835,
+      43.66195,
+      -79.3563,
+      43.67532
+    ],
+    "dominantZones": [
+      "R",
+      "ON",
+      "OC",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Castle Frank",
+      "College",
+      "Sherbourne",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "109",
+    "name": "Caledonia-Fairbank",
+    "areaCode": "109",
+    "centroid": [
+      -79.45521,
+      43.68857
+    ],
+    "bbox": [
+      -79.46462,
+      43.68156,
+      -79.44577,
+      43.69569
+    ],
+    "dominantZones": [
+      "RM",
+      "OC",
+      "CR",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Caledonia",
+      "Fairbank"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "096",
+    "name": "Casa Loma",
+    "areaCode": "096",
+    "centroid": [
+      -79.40801,
+      43.68185
+    ],
+    "bbox": [
+      -79.41854,
+      43.67391,
+      -79.39793,
+      43.69078
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "OR",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Dupont",
+      "Rosedale",
+      "St Clair",
+      "St Clair West",
+      "Summerhill"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "133",
+    "name": "Centennial Scarborough",
+    "areaCode": "133",
+    "centroid": [
+      -79.15084,
+      43.78238
+    ],
+    "bbox": [
+      -79.17527,
+      43.76637,
+      -79.13414,
+      43.79892
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "167",
+    "name": "Church-Wellesley",
+    "areaCode": "167",
+    "centroid": [
+      -79.38176,
+      43.66635
+    ],
+    "bbox": [
+      -79.38679,
+      43.66136,
+      -79.37672,
+      43.67161
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "O",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Bay",
+      "Bloor-Yonge",
+      "College",
+      "Dundas",
+      "Sherbourne",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "120",
+    "name": "Clairlea-Birchmount",
+    "areaCode": "120",
+    "centroid": [
+      -79.28138,
+      43.71359
+    ],
+    "bbox": [
+      -79.30265,
+      43.69584,
+      -79.25428,
+      43.72996
+    ],
+    "dominantZones": [
+      "RD",
+      "RS",
+      "E",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Birchmount (Eglinton)",
+      "Golden Mile",
+      "Hakimi Lebovic",
+      "Ionview",
+      "O'Connor",
+      "Pharmacy (Eglinton)",
+      "Warden (Subway)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "033",
+    "name": "Clanton Park",
+    "areaCode": "033",
+    "centroid": [
+      -79.44637,
+      43.74198
+    ],
+    "bbox": [
+      -79.45967,
+      43.72807,
+      -79.43371,
+      43.75546
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "RM",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Sheppard West",
+      "Wilson"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "123",
+    "name": "Cliffcrest",
+    "areaCode": "123",
+    "centroid": [
+      -79.23553,
+      43.72112
+    ],
+    "bbox": [
+      -79.25428,
+      43.70034,
+      -79.21386,
+      43.74148
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OR",
+      "OM"
+    ],
+    "mtsaStations": [
+      "Eglinton GO"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "092",
+    "name": "Corso Italia-Davenport",
+    "areaCode": "092",
+    "centroid": [
+      -79.4475,
+      43.67766
+    ],
+    "bbox": [
+      -79.46026,
+      43.67104,
+      -79.43378,
+      43.68489
+    ],
+    "dominantZones": [
+      "R",
+      "OR",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "066",
+    "name": "Danforth",
+    "areaCode": "066",
+    "centroid": [
+      -79.32982,
+      43.68403
+    ],
+    "bbox": [
+      -79.34627,
+      43.67895,
+      -79.31278,
+      43.68918
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "O",
+      "RS"
+    ],
+    "mtsaStations": [
+      "Coxwell",
+      "Donlands",
+      "Greenwood",
+      "Pape",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "059",
+    "name": "Danforth East York",
+    "areaCode": "059",
+    "centroid": [
+      -79.3314,
+      43.68947
+    ],
+    "bbox": [
+      -79.34882,
+      43.68272,
+      -79.31309,
+      43.69644
+    ],
+    "dominantZones": [
+      "RS",
+      "RD",
+      "OR",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Cosburn",
+      "Coxwell",
+      "Donlands",
+      "Greenwood",
+      "Pape",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "047",
+    "name": "Don Valley Village",
+    "areaCode": "047",
+    "centroid": [
+      -79.35364,
+      43.78329
+    ],
+    "bbox": [
+      -79.36807,
+      43.77164,
+      -79.33963,
+      43.79517
+    ],
+    "dominantZones": [
+      "RD",
+      "RAC",
+      "RT",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Don Mills",
+      "Leslie"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "126",
+    "name": "Dorset Park",
+    "areaCode": "126",
+    "centroid": [
+      -79.27891,
+      43.75928
+    ],
+    "bbox": [
+      -79.29443,
+      43.73945,
+      -79.264,
+      43.77728
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "EH",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "172",
+    "name": "Dovercourt Village",
+    "areaCode": "172",
+    "centroid": [
+      -79.4288,
+      43.66623
+    ],
+    "bbox": [
+      -79.43929,
+      43.65988,
+      -79.41842,
+      43.67242
+    ],
+    "dominantZones": [
+      "R",
+      "OR",
+      "CR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Christie",
+      "Dufferin",
+      "Ossington"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "155",
+    "name": "Downsview",
+    "areaCode": "155",
+    "centroid": [
+      -79.47424,
+      43.7387
+    ],
+    "bbox": [
+      -79.49817,
+      43.72273,
+      -79.45273,
+      43.75554
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RM",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Downsview Park",
+      "Sheppard West",
+      "Wilson"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "168",
+    "name": "Downtown Yonge East",
+    "areaCode": "168",
+    "centroid": [
+      -79.37713,
+      43.65503
+    ],
+    "bbox": [
+      -79.38311,
+      43.64688,
+      -79.37146,
+      43.66242
+    ],
+    "dominantZones": [
+      "CR",
+      "R",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "College",
+      "Corktown",
+      "Dundas",
+      "King",
+      "Moss Park",
+      "Osgoode",
+      "Queen",
+      "St Andrew",
+      "St Patrick",
+      "Union",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "083",
+    "name": "Dufferin Grove",
+    "areaCode": "083",
+    "centroid": [
+      -79.43734,
+      43.65543
+    ],
+    "bbox": [
+      -79.44987,
+      43.64989,
+      -79.4264,
+      43.66115
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "E"
+    ],
+    "mtsaStations": [
+      "Bloor GO",
+      "Bloor-Lansdowne GO",
+      "Dufferin",
+      "Dundas West",
+      "Lansdowne",
+      "Ossington"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "062",
+    "name": "East End-Danforth",
+    "areaCode": "062",
+    "centroid": [
+      -79.29936,
+      43.68417
+    ],
+    "bbox": [
+      -79.31309,
+      43.67393,
+      -79.28406,
+      43.69247
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Danforth GO",
+      "Main Street",
+      "Victoria Park",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "148",
+    "name": "East L'Amoreaux",
+    "areaCode": "148",
+    "centroid": [
+      -79.30567,
+      43.79897
+    ],
+    "bbox": [
+      -79.32068,
+      43.78548,
+      -79.28857,
+      43.81009
+    ],
+    "dominantZones": [
+      "RD",
+      "OR",
+      "RM",
+      "RS"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "152",
+    "name": "East Willowdale",
+    "areaCode": "152",
+    "centroid": [
+      -79.40031,
+      43.77345
+    ],
+    "bbox": [
+      -79.41248,
+      43.7621,
+      -79.38806,
+      43.78501
+    ],
+    "dominantZones": [
+      "RD",
+      "RT",
+      "RM",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Bayview",
+      "Finch",
+      "North York Centre",
+      "Sheppard-Yonge"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "009",
+    "name": "Edenbridge-Humber Valley",
+    "areaCode": "009",
+    "centroid": [
+      -79.52246,
+      43.67089
+    ],
+    "bbox": [
+      -79.53901,
+      43.65136,
+      -79.50552,
+      43.68551
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "ON",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Islington"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "138",
+    "name": "Eglinton East",
+    "areaCode": "138",
+    "centroid": [
+      -79.2456,
+      43.74092
+    ],
+    "bbox": [
+      -79.26666,
+      43.7306,
+      -79.22889,
+      43.75339
+    ],
+    "dominantZones": [
+      "RD",
+      "CR",
+      "RAC",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Eglinton GO",
+      "Kennedy (Subway)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "005",
+    "name": "Elms-Old Rexdale",
+    "areaCode": "005",
+    "centroid": [
+      -79.54898,
+      43.72152
+    ],
+    "bbox": [
+      -79.56213,
+      43.70947,
+      -79.53782,
+      43.73287
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OG",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "032",
+    "name": "Englemount-Lawrence",
+    "areaCode": "032",
+    "centroid": [
+      -79.43741,
+      43.72035
+    ],
+    "bbox": [
+      -79.44855,
+      43.70586,
+      -79.42715,
+      43.73615
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Lawrence West",
+      "Yorkdale"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "011",
+    "name": "Eringate-Centennial-West Deane",
+    "areaCode": "011",
+    "centroid": [
+      -79.58044,
+      43.65802
+    ],
+    "bbox": [
+      -79.60873,
+      43.63789,
+      -79.55525,
+      43.67735
+    ],
+    "dominantZones": [
+      "RD",
+      "OR",
+      "UT",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "159",
+    "name": "Etobicoke City Centre",
+    "areaCode": "159",
+    "centroid": [
+      -79.54078,
+      43.62571
+    ],
+    "bbox": [
+      -79.56835,
+      43.60505,
+      -79.51317,
+      43.64877
+    ],
+    "dominantZones": [
+      "E",
+      "UT",
+      "RD",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Islington",
+      "Kipling"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "013",
+    "name": "Etobicoke West Mall",
+    "areaCode": "013",
+    "centroid": [
+      -79.56894,
+      43.64506
+    ],
+    "bbox": [
+      -79.5795,
+      43.63531,
+      -79.55959,
+      43.65425
+    ],
+    "dominantZones": [
+      "RD",
+      "RA",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "150",
+    "name": "Fenside-Parkwoods",
+    "areaCode": "150",
+    "centroid": [
+      -79.33092,
+      43.76157
+    ],
+    "bbox": [
+      -79.35967,
+      43.75198,
+      -79.31402,
+      43.76836
+    ],
+    "dominantZones": [
+      "RM",
+      "UT",
+      "RD",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "044",
+    "name": "Flemingdon Park",
+    "areaCode": "044",
+    "centroid": [
+      -79.33265,
+      43.71593
+    ],
+    "bbox": [
+      -79.35263,
+      43.7077,
+      -79.31929,
+      43.72519
+    ],
+    "dominantZones": [
+      "ON",
+      "UT",
+      "RA",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Aga Khan Park & Museum",
+      "Flemingdon Park",
+      "Sunnybrook Park",
+      "Wynford"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "102",
+    "name": "Forest Hill North",
+    "areaCode": "102",
+    "centroid": [
+      -79.42816,
+      43.70421
+    ],
+    "bbox": [
+      -79.44069,
+      43.69804,
+      -79.41596,
+      43.71051
+    ],
+    "dominantZones": [
+      "RD",
+      "R",
+      "UT",
+      "O"
+    ],
+    "mtsaStations": [
+      "Eglinton West",
+      "Forest Hill",
+      "Oakwood"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "101",
+    "name": "Forest Hill South",
+    "areaCode": "101",
+    "centroid": [
+      -79.41432,
+      43.69453
+    ],
+    "bbox": [
+      -79.42556,
+      43.68349,
+      -79.40087,
+      43.70408
+    ],
+    "dominantZones": [
+      "RD",
+      "R",
+      "ON",
+      "RA"
+    ],
+    "mtsaStations": [
+      "Forest Hill",
+      "St Clair",
+      "St Clair West"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "163",
+    "name": "Fort York-Liberty Village",
+    "areaCode": "163",
+    "centroid": [
+      -79.413,
+      43.63427
+    ],
+    "bbox": [
+      -79.42894,
+      43.62626,
+      -79.39692,
+      43.64061
+    ],
+    "dominantZones": [
+      "UT"
+    ],
+    "mtsaStations": [
+      "Front-Spadina",
+      "King-Liberty"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "025",
+    "name": "Glenfield-Jane Heights",
+    "areaCode": "025",
+    "centroid": [
+      -79.51346,
+      43.74563
+    ],
+    "bbox": [
+      -79.53056,
+      43.73289,
+      -79.49423,
+      43.75987
+    ],
+    "dominantZones": [
+      "RM",
+      "ON",
+      "RD",
+      "RA"
+    ],
+    "mtsaStations": [
+      "Driftwood",
+      "Jane and Finch",
+      "Norfinch Oakdale",
+      "Tobermory"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "141",
+    "name": "Golfdale-Cedarbrae-Woburn",
+    "areaCode": "141",
+    "centroid": [
+      -79.22,
+      43.76002
+    ],
+    "bbox": [
+      -79.24323,
+      43.74148,
+      -79.20133,
+      43.77856
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "065",
+    "name": "Greenwood-Coxwell",
+    "areaCode": "065",
+    "centroid": [
+      -79.32432,
+      43.67261
+    ],
+    "bbox": [
+      -79.33238,
+      43.66155,
+      -79.31485,
+      43.68337
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Coxwell",
+      "Donlands",
+      "Greenwood"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "140",
+    "name": "Guildwood",
+    "areaCode": "140",
+    "centroid": [
+      -79.19504,
+      43.74883
+    ],
+    "bbox": [
+      -79.21128,
+      43.735,
+      -79.17076,
+      43.759
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RA",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "165",
+    "name": "Harbourfront-CityPlace",
+    "areaCode": "165",
+    "centroid": [
+      -79.39038,
+      43.64012
+    ],
+    "bbox": [
+      -79.40142,
+      43.63369,
+      -79.37958,
+      43.64529
+    ],
+    "dominantZones": [
+      "CR",
+      "CRE",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Front-Spadina",
+      "King",
+      "St Andrew",
+      "Union"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "053",
+    "name": "Henry Farm",
+    "areaCode": "053",
+    "centroid": [
+      -79.34124,
+      43.77114
+    ],
+    "bbox": [
+      -79.36414,
+      43.76649,
+      -79.3196,
+      43.77622
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "RA",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Don Mills",
+      "Leslie"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "088",
+    "name": "High Park North",
+    "areaCode": "088",
+    "centroid": [
+      -79.4663,
+      43.65756
+    ],
+    "bbox": [
+      -79.48002,
+      43.65114,
+      -79.44987,
+      43.66313
+    ],
+    "dominantZones": [
+      "R",
+      "OR",
+      "CR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Bloor GO",
+      "Dundas West",
+      "High Park",
+      "Keele",
+      "Runnymede"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "087",
+    "name": "High Park-Swansea",
+    "areaCode": "087",
+    "centroid": [
+      -79.46787,
+      43.64506
+    ],
+    "bbox": [
+      -79.49282,
+      43.63344,
+      -79.44619,
+      43.65632
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Bloor GO",
+      "Dundas West",
+      "High Park",
+      "Jane",
+      "Keele",
+      "Old Mill",
+      "Runnymede"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "134",
+    "name": "Highland Creek",
+    "areaCode": "134",
+    "centroid": [
+      -79.17747,
+      43.79077
+    ],
+    "bbox": [
+      -79.19701,
+      43.77885,
+      -79.15145,
+      43.80011
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "048",
+    "name": "Hillcrest Village",
+    "areaCode": "048",
+    "centroid": [
+      -79.3548,
+      43.80299
+    ],
+    "bbox": [
+      -79.37185,
+      43.79001,
+      -79.33554,
+      43.81565
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "RM",
+      "RT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "161",
+    "name": "Humber Bay Shores",
+    "areaCode": "161",
+    "centroid": [
+      -79.48064,
+      43.62239
+    ],
+    "bbox": [
+      -79.49319,
+      43.61033,
+      -79.46913,
+      43.63344
+    ],
+    "dominantZones": [
+      "OR",
+      "RA",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Park Lawn"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "008",
+    "name": "Humber Heights-Westmount",
+    "areaCode": "008",
+    "centroid": [
+      -79.52242,
+      43.69223
+    ],
+    "bbox": [
+      -79.53439,
+      43.67891,
+      -79.50547,
+      43.70493
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RAC",
+      "OR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "021",
+    "name": "Humber Summit",
+    "areaCode": "021",
+    "centroid": [
+      -79.55617,
+      43.75892
+    ],
+    "bbox": [
+      -79.58521,
+      43.74625,
+      -79.53056,
+      43.77269
+    ],
+    "dominantZones": [
+      "EH",
+      "RM",
+      "ON",
+      "RD"
+    ],
+    "mtsaStations": [
+      "Duncanwoods",
+      "Emery",
+      "Milvan Rumike",
+      "Pearldale",
+      "Rowntree Mills",
+      "Signet Arrow"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "022",
+    "name": "Humbermede",
+    "areaCode": "022",
+    "centroid": [
+      -79.54237,
+      43.74343
+    ],
+    "bbox": [
+      -79.56862,
+      43.73144,
+      -79.52628,
+      43.75451
+    ],
+    "dominantZones": [
+      "ON",
+      "RM",
+      "RD",
+      "EH"
+    ],
+    "mtsaStations": [
+      "Duncanwoods",
+      "Emery",
+      "Milvan Rumike",
+      "Pearldale",
+      "Rowntree Mills",
+      "Signet Arrow"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "106",
+    "name": "Humewood-Cedarvale",
+    "areaCode": "106",
+    "centroid": [
+      -79.42768,
+      43.69137
+    ],
+    "bbox": [
+      -79.43719,
+      43.68145,
+      -79.41849,
+      43.70099
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "ON",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Eglinton West",
+      "Forest Hill",
+      "St Clair West"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "125",
+    "name": "Ionview",
+    "areaCode": "125",
+    "centroid": [
+      -79.27247,
+      43.73536
+    ],
+    "bbox": [
+      -79.28158,
+      43.7226,
+      -79.26297,
+      43.74584
+    ],
+    "dominantZones": [
+      "RD",
+      "RA",
+      "UT",
+      "RS"
+    ],
+    "mtsaStations": [
+      "Birchmount (Eglinton)",
+      "Ionview",
+      "Kennedy (Subway)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "158",
+    "name": "Islington",
+    "areaCode": "158",
+    "centroid": [
+      -79.54753,
+      43.64634
+    ],
+    "bbox": [
+      -79.5673,
+      43.63051,
+      -79.51703,
+      43.65986
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Islington",
+      "Kipling"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "090",
+    "name": "Junction Area",
+    "areaCode": "090",
+    "centroid": [
+      -79.47144,
+      43.66789
+    ],
+    "bbox": [
+      -79.48394,
+      43.66006,
+      -79.45602,
+      43.67938
+    ],
+    "dominantZones": [
+      "R",
+      "E",
+      "CR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "High Park",
+      "Keele",
+      "St. Clair-Old Weston"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "171",
+    "name": "Junction-Wallace Emerson",
+    "areaCode": "171",
+    "centroid": [
+      -79.44512,
+      43.6653
+    ],
+    "bbox": [
+      -79.46005,
+      43.65688,
+      -79.43301,
+      43.67429
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "E",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Bloor GO",
+      "Bloor-Lansdowne GO",
+      "Dufferin",
+      "Dundas West",
+      "Lansdowne"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "110",
+    "name": "Keelesdale-Eglinton West",
+    "areaCode": "110",
+    "centroid": [
+      -79.47144,
+      43.68573
+    ],
+    "bbox": [
+      -79.48708,
+      43.67922,
+      -79.46044,
+      43.69216
+    ],
+    "dominantZones": [
+      "RM",
+      "CR",
+      "OR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Caledonia",
+      "Keelesdale",
+      "St. Clair-Old Weston"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "124",
+    "name": "Kennedy Park",
+    "areaCode": "124",
+    "centroid": [
+      -79.26038,
+      43.72556
+    ],
+    "bbox": [
+      -79.27485,
+      43.71416,
+      -79.24549,
+      43.7367
+    ],
+    "dominantZones": [
+      "RD",
+      "OC",
+      "RS",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Kennedy (Subway)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "078",
+    "name": "Kensington-Chinatown",
+    "areaCode": "078",
+    "centroid": [
+      -79.39724,
+      43.65355
+    ],
+    "bbox": [
+      -79.40772,
+      43.64719,
+      -79.38663,
+      43.65986
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "IH"
+    ],
+    "mtsaStations": [
+      "College",
+      "Dundas",
+      "King",
+      "King-Bathurst",
+      "Osgoode",
+      "Queen",
+      "Queen-Spadina",
+      "Queens Park",
+      "St Andrew",
+      "St Patrick"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "006",
+    "name": "Kingsview Village-The Westway",
+    "areaCode": "006",
+    "centroid": [
+      -79.54786,
+      43.69899
+    ],
+    "bbox": [
+      -79.56945,
+      43.68563,
+      -79.53165,
+      43.71299
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "UT",
+      "RAC"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "015",
+    "name": "Kingsway South",
+    "areaCode": "015",
+    "centroid": [
+      -79.51058,
+      43.65352
+    ],
+    "bbox": [
+      -79.52679,
+      43.64611,
+      -79.49088,
+      43.66281
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Islington",
+      "Old Mill"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "147",
+    "name": "L'Amoreaux West",
+    "areaCode": "147",
+    "centroid": [
+      -79.32306,
+      43.79225
+    ],
+    "bbox": [
+      -79.33554,
+      43.77524,
+      -79.31095,
+      43.80569
+    ],
+    "dominantZones": [
+      "RD",
+      "RS",
+      "RM",
+      "RAC"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "114",
+    "name": "Lambton Baby Point",
+    "areaCode": "114",
+    "centroid": [
+      -79.49604,
+      43.65742
+    ],
+    "bbox": [
+      -79.51221,
+      43.64744,
+      -79.48448,
+      43.66586
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RS",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Jane",
+      "Old Mill"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "038",
+    "name": "Lansing-Westgate",
+    "areaCode": "038",
+    "centroid": [
+      -79.42475,
+      43.75427
+    ],
+    "bbox": [
+      -79.44043,
+      43.73615,
+      -79.40839,
+      43.76809
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OC",
+      "OR"
+    ],
+    "mtsaStations": [
+      "North York Centre",
+      "Sheppard-Yonge"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "105",
+    "name": "Lawrence Park North",
+    "areaCode": "105",
+    "centroid": [
+      -79.40398,
+      43.73006
+    ],
+    "bbox": [
+      -79.41698,
+      43.72257,
+      -79.39008,
+      43.73691
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "CR",
+      "OG"
+    ],
+    "mtsaStations": [
+      "Lawrence"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "103",
+    "name": "Lawrence Park South",
+    "areaCode": "103",
+    "centroid": [
+      -79.40604,
+      43.71721
+    ],
+    "bbox": [
+      -79.42222,
+      43.70303,
+      -79.38829,
+      43.72768
+    ],
+    "dominantZones": [
+      "RD",
+      "R",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Lawrence"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "056",
+    "name": "Leaside-Bennington",
+    "areaCode": "056",
+    "centroid": [
+      -79.36607,
+      43.7038
+    ],
+    "bbox": [
+      -79.38008,
+      43.67851,
+      -79.35056,
+      43.72171
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RM",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Laird",
+      "Leaside",
+      "Sunnybrook Park",
+      "Thorncliffe Park"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "084",
+    "name": "Little Portugal",
+    "areaCode": "084",
+    "centroid": [
+      -79.43032,
+      43.64754
+    ],
+    "bbox": [
+      -79.44405,
+      43.64061,
+      -79.4214,
+      43.6536
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "UT",
+      "EL"
+    ],
+    "mtsaStations": [
+      "King-Liberty"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "019",
+    "name": "Long Branch",
+    "areaCode": "019",
+    "centroid": [
+      -79.53334,
+      43.59236
+    ],
+    "bbox": [
+      -79.54866,
+      43.581,
+      -79.51904,
+      43.60128
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "OR",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "146",
+    "name": "Malvern East",
+    "areaCode": "146",
+    "centroid": [
+      -79.21565,
+      43.80202
+    ],
+    "bbox": [
+      -79.23875,
+      43.7856,
+      -79.19701,
+      43.81984
+    ],
+    "dominantZones": [
+      "RD",
+      "RT",
+      "RM",
+      "RS"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "145",
+    "name": "Malvern West",
+    "areaCode": "145",
+    "centroid": [
+      -79.23075,
+      43.8056
+    ],
+    "bbox": [
+      -79.24399,
+      43.79387,
+      -79.21716,
+      43.82004
+    ],
+    "dominantZones": [
+      "RD",
+      "RS",
+      "E",
+      "EH"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "029",
+    "name": "Maple Leaf",
+    "areaCode": "029",
+    "centroid": [
+      -79.48076,
+      43.71557
+    ],
+    "bbox": [
+      -79.49249,
+      43.70637,
+      -79.46978,
+      43.72487
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "UT",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "012",
+    "name": "Markland Wood",
+    "areaCode": "012",
+    "centroid": [
+      -79.57343,
+      43.63354
+    ],
+    "bbox": [
+      -79.58606,
+      43.62544,
+      -79.55677,
+      43.64443
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "RA",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "130",
+    "name": "Milliken",
+    "areaCode": "130",
+    "centroid": [
+      -79.27501,
+      43.82069
+    ],
+    "bbox": [
+      -79.30707,
+      43.80127,
+      -79.24308,
+      43.8366
+    ],
+    "dominantZones": [
+      "RD",
+      "EH",
+      "E",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "160",
+    "name": "Mimico-Queensway",
+    "areaCode": "160",
+    "centroid": [
+      -79.50575,
+      43.61406
+    ],
+    "bbox": [
+      -79.53024,
+      43.60123,
+      -79.48197,
+      43.62485
+    ],
+    "dominantZones": [
+      "E",
+      "RM",
+      "RD",
+      "UT"
+    ],
+    "mtsaStations": [
+      "Mimico",
+      "Park Lawn"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "135",
+    "name": "Morningside",
+    "areaCode": "135",
+    "centroid": [
+      -79.20704,
+      43.7824
+    ],
+    "bbox": [
+      -79.22552,
+      43.76405,
+      -79.19061,
+      43.79652
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "144",
+    "name": "Morningside Heights",
+    "areaCode": "144",
+    "centroid": [
+      -79.19772,
+      43.8279
+    ],
+    "bbox": [
+      -79.25119,
+      43.79652,
+      -79.15119,
+      43.85546
+    ],
+    "dominantZones": [
+      "ON",
+      "OR",
+      "E",
+      "RD"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "073",
+    "name": "Moss Park",
+    "areaCode": "073",
+    "centroid": [
+      -79.36745,
+      43.65653
+    ],
+    "bbox": [
+      -79.37672,
+      43.64945,
+      -79.35174,
+      43.66429
+    ],
+    "dominantZones": [
+      "CR",
+      "R",
+      "OR",
+      "UT"
+    ],
+    "mtsaStations": [
+      "College",
+      "Corktown",
+      "Dundas",
+      "King",
+      "Moss Park",
+      "Queen"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "115",
+    "name": "Mount Dennis",
+    "areaCode": "115",
+    "centroid": [
+      -79.49999,
+      43.68814
+    ],
+    "bbox": [
+      -79.51331,
+      43.68109,
+      -79.48289,
+      43.69574
+    ],
+    "dominantZones": [
+      "RM",
+      "OR",
+      "ON",
+      "RA"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "002",
+    "name": "Mount Olive-Silverstone-Jamestown",
+    "areaCode": "002",
+    "centroid": [
+      -79.58726,
+      43.74687
+    ],
+    "bbox": [
+      -79.60338,
+      43.72807,
+      -79.56862,
+      43.76302
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RT",
+      "RAC"
+    ],
+    "mtsaStations": [
+      "Albion",
+      "Martin Grove",
+      "Mount Olive",
+      "Rowntree Mills",
+      "Stevenson"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "099",
+    "name": "Mount Pleasant East",
+    "areaCode": "099",
+    "centroid": [
+      -79.38494,
+      43.70483
+    ],
+    "bbox": [
+      -79.40048,
+      43.69094,
+      -79.37174,
+      43.71908
+    ],
+    "dominantZones": [
+      "R",
+      "OC",
+      "RD",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Davisville",
+      "Leaside",
+      "Mount Pleasant",
+      "St Clair"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "018",
+    "name": "New Toronto",
+    "areaCode": "018",
+    "centroid": [
+      -79.51036,
+      43.60058
+    ],
+    "bbox": [
+      -79.52671,
+      43.58699,
+      -79.49688,
+      43.61345
+    ],
+    "dominantZones": [
+      "E",
+      "RM",
+      "OR",
+      "RD"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "050",
+    "name": "Newtonbrook East",
+    "areaCode": "050",
+    "centroid": [
+      -79.40594,
+      43.79154
+    ],
+    "bbox": [
+      -79.42008,
+      43.77977,
+      -79.39215,
+      43.80327
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "OR",
+      "RM"
+    ],
+    "mtsaStations": [
+      "Finch"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "036",
+    "name": "Newtonbrook West",
+    "areaCode": "036",
+    "centroid": [
+      -79.43142,
+      43.78583
+    ],
+    "bbox": [
+      -79.44668,
+      43.77386,
+      -79.41558,
+      43.798
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Finch"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "068",
+    "name": "North Riverdale",
+    "areaCode": "068",
+    "centroid": [
+      -79.35126,
+      43.672
+    ],
+    "bbox": [
+      -79.36339,
+      43.66453,
+      -79.34082,
+      43.67895
+    ],
+    "dominantZones": [
+      "R",
+      "OR",
+      "CR",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Broadview",
+      "Chester",
+      "Donlands",
+      "Pape"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "074",
+    "name": "North St.James Town",
+    "areaCode": "074",
+    "centroid": [
+      -79.37525,
+      43.66962
+    ],
+    "bbox": [
+      -79.38057,
+      43.66629,
+      -79.36956,
+      43.67248
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Bloor-Yonge",
+      "Castle Frank",
+      "Sherbourne",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "173",
+    "name": "North Toronto",
+    "areaCode": "173",
+    "centroid": [
+      -79.39507,
+      43.71025
+    ],
+    "bbox": [
+      -79.39956,
+      43.70673,
+      -79.3902,
+      43.71379
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "O",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Eglinton",
+      "Mount Pleasant"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "054",
+    "name": "O'Connor-Parkview",
+    "areaCode": "054",
+    "centroid": [
+      -79.31223,
+      43.7068
+    ],
+    "bbox": [
+      -79.33818,
+      43.69492,
+      -79.29348,
+      43.71727
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "E",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Flemingdon Park",
+      "Victoria Park"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "154",
+    "name": "Oakdale-Beverley Heights",
+    "areaCode": "154",
+    "centroid": [
+      -79.51074,
+      43.72656
+    ],
+    "bbox": [
+      -79.53225,
+      43.7149,
+      -79.48131,
+      43.73939
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "RM",
+      "E"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "121",
+    "name": "Oakridge",
+    "areaCode": "121",
+    "centroid": [
+      -79.27971,
+      43.69741
+    ],
+    "bbox": [
+      -79.29096,
+      43.68929,
+      -79.26755,
+      43.71205
+    ],
+    "dominantZones": [
+      "RS",
+      "RD",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Victoria Park",
+      "Warden (Subway)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "107",
+    "name": "Oakwood Village",
+    "areaCode": "107",
+    "centroid": [
+      -79.43979,
+      43.68857
+    ],
+    "bbox": [
+      -79.45028,
+      43.67876,
+      -79.42909,
+      43.69851
+    ],
+    "dominantZones": [
+      "RM",
+      "CR",
+      "RA",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Eglinton West",
+      "Fairbank",
+      "Oakwood"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "058",
+    "name": "Old East York",
+    "areaCode": "058",
+    "centroid": [
+      -79.33549,
+      43.69678
+    ],
+    "bbox": [
+      -79.35106,
+      43.68943,
+      -79.31743,
+      43.70337
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RS",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Cosburn"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "080",
+    "name": "Palmerston-Little Italy",
+    "areaCode": "080",
+    "centroid": [
+      -79.41841,
+      43.65916
+    ],
+    "bbox": [
+      -79.42944,
+      43.6536,
+      -79.40772,
+      43.66512
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "Bathurst",
+      "Christie",
+      "Ossington",
+      "Spadina"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "149",
+    "name": "Parkwoods-O'Connor Hills",
+    "areaCode": "149",
+    "centroid": [
+      -79.32958,
+      43.7498
+    ],
+    "bbox": [
+      -79.34985,
+      43.73979,
+      -79.30979,
+      43.76366
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "RM",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "023",
+    "name": "Pelmo Park-Humberlea",
+    "areaCode": "023",
+    "centroid": [
+      -79.52828,
+      43.71752
+    ],
+    "bbox": [
+      -79.54486,
+      43.70587,
+      -79.50579,
+      43.73505
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "ON",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "067",
+    "name": "Playter Estates-Danforth",
+    "areaCode": "067",
+    "centroid": [
+      -79.35489,
+      43.6797
+    ],
+    "bbox": [
+      -79.36496,
+      43.67532,
+      -79.34484,
+      43.68408
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "RD",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Broadview",
+      "Chester",
+      "Donlands",
+      "Pape"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "046",
+    "name": "Pleasant View",
+    "areaCode": "046",
+    "centroid": [
+      -79.33495,
+      43.78698
+    ],
+    "bbox": [
+      -79.3444,
+      43.77467,
+      -79.32302,
+      43.80233
+    ],
+    "dominantZones": [
+      "RM",
+      "RD",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "010",
+    "name": "Princess-Rosethorn",
+    "areaCode": "010",
+    "centroid": [
+      -79.54456,
+      43.66605
+    ],
+    "bbox": [
+      -79.56318,
+      43.65002,
+      -79.5264,
+      43.67984
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Islington"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "072",
+    "name": "Regent Park",
+    "areaCode": "072",
+    "centroid": [
+      -79.36051,
+      43.65999
+    ],
+    "bbox": [
+      -79.36704,
+      43.65562,
+      -79.35432,
+      43.66453
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "UT",
+      "E"
+    ],
+    "mtsaStations": [
+      "Corktown",
+      "Moss Park"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "004",
+    "name": "Rexdale-Kipling",
+    "areaCode": "004",
+    "centroid": [
+      -79.56623,
+      43.72373
+    ],
+    "bbox": [
+      -79.57751,
+      43.7117,
+      -79.55496,
+      43.73607
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RA"
+    ],
+    "mtsaStations": [
+      "Etobicoke North"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "111",
+    "name": "Rockcliffe-Smythe",
+    "areaCode": "111",
+    "centroid": [
+      -79.49442,
+      43.67479
+    ],
+    "bbox": [
+      -79.51308,
+      43.66263,
+      -79.47242,
+      43.68535
+    ],
+    "dominantZones": [
+      "RM",
+      "OG",
+      "ON",
+      "RD"
+    ],
+    "mtsaStations": [
+      "St. Clair-Old Weston"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "086",
+    "name": "Roncesvalles",
+    "areaCode": "086",
+    "centroid": [
+      -79.44299,
+      43.64612
+    ],
+    "bbox": [
+      -79.45245,
+      43.63872,
+      -79.42821,
+      43.65688
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Bloor GO",
+      "Dundas West",
+      "King-Liberty"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "098",
+    "name": "Rosedale-Moore Park",
+    "areaCode": "098",
+    "centroid": [
+      -79.37965,
+      43.68281
+    ],
+    "bbox": [
+      -79.39534,
+      43.67023,
+      -79.36339,
+      43.69503
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "R",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Bay",
+      "Bloor-Yonge",
+      "Castle Frank",
+      "Rosedale",
+      "Sherbourne",
+      "St Clair",
+      "Summerhill",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "089",
+    "name": "Runnymede-Bloor West Village",
+    "areaCode": "089",
+    "centroid": [
+      -79.48571,
+      43.65927
+    ],
+    "bbox": [
+      -79.49923,
+      43.64933,
+      -79.4763,
+      43.66683
+    ],
+    "dominantZones": [
+      "R",
+      "RM",
+      "CR",
+      "O"
+    ],
+    "mtsaStations": [
+      "Jane",
+      "Runnymede"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "028",
+    "name": "Rustic",
+    "areaCode": "028",
+    "centroid": [
+      -79.49809,
+      43.71161
+    ],
+    "bbox": [
+      -79.50783,
+      43.70288,
+      -79.48767,
+      43.7201
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "ON",
+      "RA"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "139",
+    "name": "Scarborough Village",
+    "areaCode": "139",
+    "centroid": [
+      -79.21681,
+      43.73865
+    ],
+    "bbox": [
+      -79.22889,
+      43.72676,
+      -79.20471,
+      43.75113
+    ],
+    "dominantZones": [
+      "RD",
+      "CR",
+      "RA",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Eglinton GO"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "174",
+    "name": "South Eglinton-Davisville",
+    "areaCode": "174",
+    "centroid": [
+      -79.39262,
+      43.70193
+    ],
+    "bbox": [
+      -79.39837,
+      43.69567,
+      -79.38623,
+      43.70841
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "Davisville",
+      "Eglinton",
+      "Mount Pleasant"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "085",
+    "name": "South Parkdale",
+    "areaCode": "085",
+    "centroid": [
+      -79.43934,
+      43.6367
+    ],
+    "bbox": [
+      -79.47424,
+      43.62979,
+      -79.41957,
+      43.64231
+    ],
+    "dominantZones": [
+      "R",
+      "OR",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [
+      "King-Liberty"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "070",
+    "name": "South Riverdale",
+    "areaCode": "070",
+    "centroid": [
+      -79.33562,
+      43.6492
+    ],
+    "bbox": [
+      -79.36075,
+      43.61273,
+      -79.30399,
+      43.67494
+    ],
+    "dominantZones": [
+      "R",
+      "E",
+      "EL",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Corktown",
+      "Leslieville"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "166",
+    "name": "St Lawrence-East Bayfront-The Islands",
+    "areaCode": "166",
+    "centroid": [
+      -79.37435,
+      43.63224
+    ],
+    "bbox": [
+      -79.4049,
+      43.61195,
+      -79.3473,
+      43.65635
+    ],
+    "dominantZones": [
+      "CR",
+      "R",
+      "O",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Corktown",
+      "King",
+      "Queen",
+      "St Andrew",
+      "Union"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "040",
+    "name": "St.Andrew-Windfields",
+    "areaCode": "040",
+    "centroid": [
+      -79.37914,
+      43.75626
+    ],
+    "bbox": [
+      -79.40839,
+      43.7433,
+      -79.3439,
+      43.76649
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RM"
+    ],
+    "mtsaStations": [
+      "York Mills"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "116",
+    "name": "Steeles",
+    "areaCode": "116",
+    "centroid": [
+      -79.32121,
+      43.81296
+    ],
+    "bbox": [
+      -79.34132,
+      43.80233,
+      -79.30101,
+      43.82369
+    ],
+    "dominantZones": [
+      "RD",
+      "RS",
+      "E",
+      "OR"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "016",
+    "name": "Stonegate-Queensway",
+    "areaCode": "016",
+    "centroid": [
+      -79.50113,
+      43.63552
+    ],
+    "bbox": [
+      -79.52344,
+      43.62049,
+      -79.47424,
+      43.65007
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "E"
+    ],
+    "mtsaStations": [
+      "Islington",
+      "Old Mill"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "118",
+    "name": "Tam O'Shanter-Sullivan",
+    "areaCode": "118",
+    "centroid": [
+      -79.30292,
+      43.78013
+    ],
+    "bbox": [
+      -79.32302,
+      43.76837,
+      -79.28461,
+      43.79607
+    ],
+    "dominantZones": [
+      "RD",
+      "OG",
+      "OR",
+      "RAC"
+    ],
+    "mtsaStations": [
+      "Agincourt"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "061",
+    "name": "Taylor-Massey",
+    "areaCode": "061",
+    "centroid": [
+      -79.2959,
+      43.695
+    ],
+    "bbox": [
+      -79.30631,
+      43.68871,
+      -79.28776,
+      43.70302
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RAC",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Main Street",
+      "Victoria Park"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "063",
+    "name": "The Beaches",
+    "areaCode": "063",
+    "centroid": [
+      -79.2996,
+      43.67105
+    ],
+    "bbox": [
+      -79.32948,
+      43.65924,
+      -79.28002,
+      43.68081
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "OR",
+      "E"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "003",
+    "name": "Thistletown-Beaumond Heights",
+    "areaCode": "003",
+    "centroid": [
+      -79.56349,
+      43.73799
+    ],
+    "bbox": [
+      -79.58256,
+      43.72773,
+      -79.5461,
+      43.74625
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RS",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Mount Olive",
+      "Pearldale",
+      "Rowntree Mills"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "055",
+    "name": "Thorncliffe Park",
+    "areaCode": "055",
+    "centroid": [
+      -79.34998,
+      43.70775
+    ],
+    "bbox": [
+      -79.3648,
+      43.69826,
+      -79.33505,
+      43.71631
+    ],
+    "dominantZones": [
+      "ON",
+      "E",
+      "UT",
+      "EO"
+    ],
+    "mtsaStations": [
+      "Laird",
+      "Sunnybrook Park",
+      "Thorncliffe Park"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "081",
+    "name": "Trinity-Bellwoods",
+    "areaCode": "081",
+    "centroid": [
+      -79.41534,
+      43.65018
+    ],
+    "bbox": [
+      -79.4264,
+      43.64349,
+      -79.40401,
+      43.65648
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "King-Bathurst",
+      "King-Liberty",
+      "Queen-Spadina"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "079",
+    "name": "University",
+    "areaCode": "079",
+    "centroid": [
+      -79.40118,
+      43.66251
+    ],
+    "bbox": [
+      -79.41121,
+      43.65648,
+      -79.39049,
+      43.66872
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "O",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Bathurst",
+      "Bay",
+      "Bloor-Yonge",
+      "College",
+      "Museum",
+      "Queens Park",
+      "Spadina",
+      "St George",
+      "St Patrick"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "043",
+    "name": "Victoria Village",
+    "areaCode": "043",
+    "centroid": [
+      -79.31487,
+      43.72849
+    ],
+    "bbox": [
+      -79.33156,
+      43.7151,
+      -79.29916,
+      43.74214
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "E",
+      "EH"
+    ],
+    "mtsaStations": [
+      "O'Connor",
+      "Pharmacy (Eglinton)",
+      "Sloane"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "164",
+    "name": "Wellington Place",
+    "areaCode": "164",
+    "centroid": [
+      -79.39463,
+      43.64585
+    ],
+    "bbox": [
+      -79.40401,
+      43.64075,
+      -79.38502,
+      43.65067
+    ],
+    "dominantZones": [
+      "CRE",
+      "CR",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "Front-Spadina",
+      "King",
+      "King-Bathurst",
+      "Osgoode",
+      "Queen",
+      "Queen-Spadina",
+      "St Andrew",
+      "St Patrick",
+      "Union"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "136",
+    "name": "West Hill",
+    "areaCode": "136",
+    "centroid": [
+      -79.17668,
+      43.76749
+    ],
+    "bbox": [
+      -79.20398,
+      43.75387,
+      -79.14505,
+      43.78121
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "E",
+      "UT"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "001",
+    "name": "West Humber-Clairville",
+    "areaCode": "001",
+    "centroid": [
+      -79.59636,
+      43.71619
+    ],
+    "bbox": [
+      -79.63926,
+      43.66877,
+      -79.55236,
+      43.75786
+    ],
+    "dominantZones": [
+      "E",
+      "UT",
+      "RD",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Albion",
+      "Etobicoke North",
+      "Humber College",
+      "Martin Grove",
+      "Stevenson",
+      "Westmore",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "162",
+    "name": "West Queen West",
+    "areaCode": "162",
+    "centroid": [
+      -79.41091,
+      43.64293
+    ],
+    "bbox": [
+      -79.42241,
+      43.64007,
+      -79.40127,
+      43.64719
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "E",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Front-Spadina",
+      "King-Bathurst",
+      "King-Liberty",
+      "Queen-Spadina"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "143",
+    "name": "West Rouge",
+    "areaCode": "143",
+    "centroid": [
+      -79.14802,
+      43.7986
+    ],
+    "bbox": [
+      -79.19015,
+      43.77397,
+      -79.11527,
+      43.814
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "UT",
+      "RS"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "035",
+    "name": "Westminster-Branson",
+    "areaCode": "035",
+    "centroid": [
+      -79.45242,
+      43.77881
+    ],
+    "bbox": [
+      -79.46855,
+      43.7612,
+      -79.43998,
+      43.79241
+    ],
+    "dominantZones": [
+      "ON",
+      "RD",
+      "OR",
+      "RAC"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "113",
+    "name": "Weston",
+    "areaCode": "113",
+    "centroid": [
+      -79.51572,
+      43.70272
+    ],
+    "bbox": [
+      -79.53602,
+      43.69327,
+      -79.50219,
+      43.71068
+    ],
+    "dominantZones": [
+      "RD",
+      "ON",
+      "RA",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Weston"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "091",
+    "name": "Weston-Pelham Park",
+    "areaCode": "091",
+    "centroid": [
+      -79.46025,
+      43.67395
+    ],
+    "bbox": [
+      -79.47242,
+      43.66712,
+      -79.44902,
+      43.6819
+    ],
+    "dominantZones": [
+      "R",
+      "E",
+      "UT",
+      "OR"
+    ],
+    "mtsaStations": [
+      "St. Clair-Old Weston"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "119",
+    "name": "Wexford/Maryvale",
+    "areaCode": "119",
+    "centroid": [
+      -79.29864,
+      43.74857
+    ],
+    "bbox": [
+      -79.31979,
+      43.72471,
+      -79.27786,
+      43.77273
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Birchmount (Eglinton)",
+      "Golden Mile",
+      "Hakimi Lebovic",
+      "Ionview",
+      "O'Connor",
+      "Pharmacy (Eglinton)"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "037",
+    "name": "Willowdale West",
+    "areaCode": "037",
+    "centroid": [
+      -79.42756,
+      43.77121
+    ],
+    "bbox": [
+      -79.44301,
+      43.76334,
+      -79.41225,
+      43.77977
+    ],
+    "dominantZones": [
+      "RD",
+      "RM",
+      "OR",
+      "RT"
+    ],
+    "mtsaStations": [
+      "Finch",
+      "North York Centre",
+      "Sheppard-Yonge"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "007",
+    "name": "Willowridge-Martingrove-Richview",
+    "areaCode": "007",
+    "centroid": [
+      -79.55422,
+      43.68364
+    ],
+    "bbox": [
+      -79.57761,
+      43.67331,
+      -79.52661,
+      43.69616
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "OR",
+      "RM"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "142",
+    "name": "Woburn North",
+    "areaCode": "142",
+    "centroid": [
+      -79.23681,
+      43.77318
+    ],
+    "bbox": [
+      -79.25498,
+      43.75555,
+      -79.21117,
+      43.78925
+    ],
+    "dominantZones": [
+      "RD",
+      "E",
+      "UT",
+      "ON"
+    ],
+    "mtsaStations": [],
+    "hasMtsa": false
+  },
+  {
+    "id": "064",
+    "name": "Woodbine Corridor",
+    "areaCode": "064",
+    "centroid": [
+      -79.31541,
+      43.67677
+    ],
+    "bbox": [
+      -79.32364,
+      43.66636,
+      -79.30793,
+      43.68568
+    ],
+    "dominantZones": [
+      "R",
+      "OC",
+      "CR",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Coxwell",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "060",
+    "name": "Woodbine-Lumsden",
+    "areaCode": "060",
+    "centroid": [
+      -79.31116,
+      43.69411
+    ],
+    "bbox": [
+      -79.31937,
+      43.6864,
+      -79.30284,
+      43.70114
+    ],
+    "dominantZones": [
+      "RD",
+      "OR",
+      "ON",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Main Street",
+      "Woodbine"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "094",
+    "name": "Wychwood",
+    "areaCode": "094",
+    "centroid": [
+      -79.42551,
+      43.67692
+    ],
+    "bbox": [
+      -79.43592,
+      43.67027,
+      -79.41469,
+      43.68363
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "UT",
+      "CR"
+    ],
+    "mtsaStations": [
+      "Dupont",
+      "St Clair West"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "170",
+    "name": "Yonge-Bay Corridor",
+    "areaCode": "170",
+    "centroid": [
+      -79.38373,
+      43.65295
+    ],
+    "bbox": [
+      -79.39049,
+      43.64478,
+      -79.37697,
+      43.66137
+    ],
+    "dominantZones": [
+      "CR",
+      "IH",
+      "OR",
+      "O"
+    ],
+    "mtsaStations": [
+      "College",
+      "Dundas",
+      "King",
+      "Osgoode",
+      "Queen",
+      "Queens Park",
+      "St Andrew",
+      "St Patrick",
+      "Union",
+      "Wellesley"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "151",
+    "name": "Yonge-Doris",
+    "areaCode": "151",
+    "centroid": [
+      -79.41191,
+      43.77154
+    ],
+    "bbox": [
+      -79.41558,
+      43.76151,
+      -79.40826,
+      43.78048
+    ],
+    "dominantZones": [
+      "RD",
+      "RT",
+      "O",
+      "RA"
+    ],
+    "mtsaStations": [
+      "Finch",
+      "North York Centre",
+      "Sheppard-Yonge"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "100",
+    "name": "Yonge-Eglinton",
+    "areaCode": "100",
+    "centroid": [
+      -79.40359,
+      43.70469
+    ],
+    "bbox": [
+      -79.41149,
+      43.69561,
+      -79.39611,
+      43.71365
+    ],
+    "dominantZones": [
+      "R",
+      "RD",
+      "CR",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Davisville",
+      "Eglinton"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "097",
+    "name": "Yonge-St.Clair",
+    "areaCode": "097",
+    "centroid": [
+      -79.39787,
+      43.68786
+    ],
+    "bbox": [
+      -79.40588,
+      43.67799,
+      -79.39119,
+      43.69818
+    ],
+    "dominantZones": [
+      "R",
+      "CR",
+      "OC",
+      "O"
+    ],
+    "mtsaStations": [
+      "Davisville",
+      "Rosedale",
+      "St Clair",
+      "Summerhill"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "027",
+    "name": "York University Heights",
+    "areaCode": "027",
+    "centroid": [
+      -79.48888,
+      43.76574
+    ],
+    "bbox": [
+      -79.52174,
+      43.74252,
+      -79.46277,
+      43.78728
+    ],
+    "dominantZones": [
+      "EH",
+      "RM",
+      "RD",
+      "ON"
+    ],
+    "mtsaStations": [
+      "Downsview Park",
+      "Pioneer Village",
+      "Sheppard West",
+      "Tobermory",
+      "York University"
+    ],
+    "hasMtsa": true
+  },
+  {
+    "id": "031",
+    "name": "Yorkdale-Glen Park",
+    "areaCode": "031",
+    "centroid": [
+      -79.45711,
+      43.71467
+    ],
+    "bbox": [
+      -79.47257,
+      43.69967,
+      -79.43854,
+      43.73008
+    ],
+    "dominantZones": [
+      "RD",
+      "UT",
+      "CR",
+      "OR"
+    ],
+    "mtsaStations": [
+      "Lawrence West",
+      "Yorkdale"
+    ],
+    "hasMtsa": true
+  }
+]

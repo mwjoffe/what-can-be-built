@@ -1,0 +1,3017 @@
+{
+  "mtsaCount": 120,
+  "mtsas": [
+    {
+      "id": "mtsa-1",
+      "stationName": "Tobermory",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 638,
+      "centroid": [
+        -79.51003,
+        43.7599
+      ],
+      "bbox": [
+        -79.5171,
+        43.75365,
+        -79.50285,
+        43.76643
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Tobermory Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-2",
+      "stationName": "O'Connor",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 665,
+      "centroid": [
+        -79.30272,
+        43.72323
+      ],
+      "bbox": [
+        -79.31205,
+        43.71846,
+        -79.29525,
+        43.72957
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved O'Connor Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-3",
+      "stationName": "Pharmacy (Eglinton)",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 666,
+      "centroid": [
+        -79.29628,
+        43.72496
+      ],
+      "bbox": [
+        -79.30373,
+        43.71936,
+        -79.28889,
+        43.73232
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Pharmacy (Eglinton) Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-4",
+      "stationName": "Hakimi Lebovic",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 667,
+      "centroid": [
+        -79.29224,
+        43.72621
+      ],
+      "bbox": [
+        -79.29914,
+        43.71936,
+        -79.28509,
+        43.73414
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Hakimi Lebovic Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-5",
+      "stationName": "Golden Mile",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 668,
+      "centroid": [
+        -79.28621,
+        43.72834
+      ],
+      "bbox": [
+        -79.29378,
+        43.7208,
+        -79.27852,
+        43.73716
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Golden Mile Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-6",
+      "stationName": "Birchmount (Eglinton)",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 669,
+      "centroid": [
+        -79.27673,
+        43.73029
+      ],
+      "bbox": [
+        -79.28347,
+        43.72309,
+        -79.27046,
+        43.73676
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Birchmount (Eglinton) Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-7",
+      "stationName": "Rowntree Mills",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 637,
+      "centroid": [
+        -79.56848,
+        43.74671
+      ],
+      "bbox": [
+        -79.57646,
+        43.74039,
+        -79.56074,
+        43.75287
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Rowntree Mills Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-8",
+      "stationName": "Old Mill",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 635,
+      "centroid": [
+        -79.49702,
+        43.64947
+      ],
+      "bbox": [
+        -79.50499,
+        43.64389,
+        -79.48889,
+        43.65467
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Old Mill Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-9",
+      "stationName": "Mount Olive",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 705,
+      "centroid": [
+        -79.58078,
+        43.74405
+      ],
+      "bbox": [
+        -79.58934,
+        43.73769,
+        -79.57138,
+        43.74992
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Mount Olive Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-10",
+      "stationName": "Pearldale",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 704,
+      "centroid": [
+        -79.5622,
+        43.74871
+      ],
+      "bbox": [
+        -79.56872,
+        43.74319,
+        -79.55542,
+        43.75505
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Pearldale Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-11",
+      "stationName": "Humber College",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 636,
+      "centroid": [
+        -79.60322,
+        43.72873
+      ],
+      "bbox": [
+        -79.61077,
+        43.72238,
+        -79.59582,
+        43.73508
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Humber College Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-12",
+      "stationName": "Martin Grove",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 645,
+      "centroid": [
+        -79.59248,
+        43.73782
+      ],
+      "bbox": [
+        -79.60438,
+        43.72962,
+        -79.5805,
+        43.74478
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Martin Grove Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-13",
+      "stationName": "St Clair West",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 717,
+      "centroid": [
+        -79.41613,
+        43.6844
+      ],
+      "bbox": [
+        -79.42571,
+        43.67825,
+        -79.40801,
+        43.69096
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St Clair West Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-14",
+      "stationName": "Leaside",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 681,
+      "centroid": [
+        -79.37753,
+        43.71075
+      ],
+      "bbox": [
+        -79.38439,
+        43.70629,
+        -79.37057,
+        43.71638
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Leaside Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-15",
+      "stationName": "Davisville",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 722,
+      "centroid": [
+        -79.39614,
+        43.69942
+      ],
+      "bbox": [
+        -79.4042,
+        43.69556,
+        -79.38893,
+        43.70336
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Davisville Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-16",
+      "stationName": "Mount Pleasant",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 680,
+      "centroid": [
+        -79.3887,
+        43.70876
+      ],
+      "bbox": [
+        -79.39457,
+        43.70382,
+        -79.38278,
+        43.71307
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Mount Pleasant Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-17",
+      "stationName": "Eglinton",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 723,
+      "centroid": [
+        -79.39808,
+        43.70687
+      ],
+      "bbox": [
+        -79.40438,
+        43.70216,
+        -79.39136,
+        43.71211
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Eglinton Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-18",
+      "stationName": "Sunnybrook Park",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 640,
+      "centroid": [
+        -79.35127,
+        43.71928
+      ],
+      "bbox": [
+        -79.35903,
+        43.7141,
+        -79.34545,
+        43.72448
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Sunnybrook Park Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-19",
+      "stationName": "Aga Khan Park & Museum",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 684,
+      "centroid": [
+        -79.33492,
+        43.72278
+      ],
+      "bbox": [
+        -79.34022,
+        43.71659,
+        -79.32893,
+        43.73005
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Aga Khan Park & Museum Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-20",
+      "stationName": "Wynford",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 685,
+      "centroid": [
+        -79.327,
+        43.72752
+      ],
+      "bbox": [
+        -79.33017,
+        43.72332,
+        -79.32195,
+        43.73219
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Wynford Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-21",
+      "stationName": "Rosedale",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 719,
+      "centroid": [
+        -79.38919,
+        43.67721
+      ],
+      "bbox": [
+        -79.39805,
+        43.67218,
+        -79.38159,
+        43.6822
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Rosedale Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-22",
+      "stationName": "Summerhill",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 720,
+      "centroid": [
+        -79.39392,
+        43.68291
+      ],
+      "bbox": [
+        -79.40063,
+        43.67807,
+        -79.38552,
+        43.68681
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Summerhill Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-23",
+      "stationName": "St Clair",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 721,
+      "centroid": [
+        -79.39644,
+        43.68908
+      ],
+      "bbox": [
+        -79.40244,
+        43.68436,
+        -79.38843,
+        43.69412
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St Clair Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-24",
+      "stationName": "Broadview",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 614,
+      "centroid": [
+        -79.35711,
+        43.6777
+      ],
+      "bbox": [
+        -79.36205,
+        43.67205,
+        -79.35161,
+        43.68421
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Broadview Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-25",
+      "stationName": "Chester",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 615,
+      "centroid": [
+        -79.35084,
+        43.67864
+      ],
+      "bbox": [
+        -79.35679,
+        43.67339,
+        -79.34433,
+        43.68359
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Chester Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-26",
+      "stationName": "Pape",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 616,
+      "centroid": [
+        -79.34441,
+        43.67985
+      ],
+      "bbox": [
+        -79.34933,
+        43.67468,
+        -79.33897,
+        43.68508
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Pape Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-27",
+      "stationName": "Greenwood",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 618,
+      "centroid": [
+        -79.32994,
+        43.68244
+      ],
+      "bbox": [
+        -79.33792,
+        43.67642,
+        -79.32225,
+        43.68807
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Greenwood Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-28",
+      "stationName": "Coxwell",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 619,
+      "centroid": [
+        -79.32273,
+        43.68412
+      ],
+      "bbox": [
+        -79.33022,
+        43.67746,
+        -79.31537,
+        43.68941
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Coxwell Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-29",
+      "stationName": "Woodbine",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 620,
+      "centroid": [
+        -79.31268,
+        43.68726
+      ],
+      "bbox": [
+        -79.31973,
+        43.68141,
+        -79.30418,
+        43.6934
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Woodbine Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-30",
+      "stationName": "Main Street",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 621,
+      "centroid": [
+        -79.30185,
+        43.69025
+      ],
+      "bbox": [
+        -79.30958,
+        43.68489,
+        -79.29279,
+        43.69567
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Main Street Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-31",
+      "stationName": "Victoria Park",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 622,
+      "centroid": [
+        -79.29005,
+        43.69324
+      ],
+      "bbox": [
+        -79.29756,
+        43.68808,
+        -79.28086,
+        43.69754
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Victoria Park Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-32",
+      "stationName": "Castle Frank",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 649,
+      "centroid": [
+        -79.37171,
+        43.67342
+      ],
+      "bbox": [
+        -79.37796,
+        43.66734,
+        -79.3641,
+        43.67844
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Castle Frank Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-33",
+      "stationName": "Bathurst",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 661,
+      "centroid": [
+        -79.41191,
+        43.66524
+      ],
+      "bbox": [
+        -79.41787,
+        43.65937,
+        -79.40663,
+        43.67095
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bathurst Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-34",
+      "stationName": "Christie",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 660,
+      "centroid": [
+        -79.41874,
+        43.6645
+      ],
+      "bbox": [
+        -79.42571,
+        43.65908,
+        -79.41082,
+        43.6703
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Christie Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-35",
+      "stationName": "Ossington",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 659,
+      "centroid": [
+        -79.42703,
+        43.66238
+      ],
+      "bbox": [
+        -79.4343,
+        43.65649,
+        -79.41968,
+        43.66849
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Ossington Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-36",
+      "stationName": "Dufferin",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 658,
+      "centroid": [
+        -79.43569,
+        43.66055
+      ],
+      "bbox": [
+        -79.44287,
+        43.65352,
+        -79.42866,
+        43.66644
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Dufferin Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-37",
+      "stationName": "Lansdowne",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 657,
+      "centroid": [
+        -79.44286,
+        43.65835
+      ],
+      "bbox": [
+        -79.45108,
+        43.65106,
+        -79.43488,
+        43.66542
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Lansdowne Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-38",
+      "stationName": "Dundas West",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 654,
+      "centroid": [
+        -79.45251,
+        43.65665
+      ],
+      "bbox": [
+        -79.45765,
+        43.65074,
+        -79.44648,
+        43.66276
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Dundas West Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-39",
+      "stationName": "Keele",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 653,
+      "centroid": [
+        -79.4603,
+        43.65679
+      ],
+      "bbox": [
+        -79.46695,
+        43.65118,
+        -79.45323,
+        43.66223
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Keele Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-40",
+      "stationName": "High Park",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 652,
+      "centroid": [
+        -79.4664,
+        43.65512
+      ],
+      "bbox": [
+        -79.47567,
+        43.65005,
+        -79.45781,
+        43.66091
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved High Park Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-41",
+      "stationName": "Runnymede",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 651,
+      "centroid": [
+        -79.4762,
+        43.65197
+      ],
+      "bbox": [
+        -79.48333,
+        43.6455,
+        -79.46958,
+        43.65854
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Runnymede Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-42",
+      "stationName": "Jane",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 650,
+      "centroid": [
+        -79.48493,
+        43.64927
+      ],
+      "bbox": [
+        -79.49095,
+        43.64355,
+        -79.47909,
+        43.65624
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Jane Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-43",
+      "stationName": "Islington",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 627,
+      "centroid": [
+        -79.52379,
+        43.64563
+      ],
+      "bbox": [
+        -79.53261,
+        43.63992,
+        -79.51431,
+        43.65243
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Islington Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-44",
+      "stationName": "Kipling",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 626,
+      "centroid": [
+        -79.53648,
+        43.63888
+      ],
+      "bbox": [
+        -79.54618,
+        43.63069,
+        -79.52695,
+        43.64622
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Kipling Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-45",
+      "stationName": "Dupont",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 718,
+      "centroid": [
+        -79.40825,
+        43.67449
+      ],
+      "bbox": [
+        -79.41589,
+        43.66989,
+        -79.39951,
+        43.67961
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Dupont Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-46",
+      "stationName": "Warden (Subway)",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 648,
+      "centroid": [
+        -79.27906,
+        43.71145
+      ],
+      "bbox": [
+        -79.28728,
+        43.70473,
+        -79.26943,
+        43.71736
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Warden (Subway) Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-47",
+      "stationName": "Ionview",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 664,
+      "centroid": [
+        -79.27374,
+        43.7315
+      ],
+      "bbox": [
+        -79.27997,
+        43.72309,
+        -79.26766,
+        43.7375
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Ionview Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-48",
+      "stationName": "Sloane",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 686,
+      "centroid": [
+        -79.31373,
+        43.72676
+      ],
+      "bbox": [
+        -79.32163,
+        43.7221,
+        -79.30436,
+        43.73043
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Sloane Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-49",
+      "stationName": "Laird",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 682,
+      "centroid": [
+        -79.36369,
+        43.71295
+      ],
+      "bbox": [
+        -79.37287,
+        43.70726,
+        -79.35257,
+        43.71876
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Laird Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-50",
+      "stationName": "Forest Hill",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 677,
+      "centroid": [
+        -79.42629,
+        43.70123
+      ],
+      "bbox": [
+        -79.43275,
+        43.69599,
+        -79.41934,
+        43.70668
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Forest Hill Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-51",
+      "stationName": "Lawrence",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 724,
+      "centroid": [
+        -79.40332,
+        43.72606
+      ],
+      "bbox": [
+        -79.41145,
+        43.72152,
+        -79.39609,
+        43.73165
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Lawrence Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-52",
+      "stationName": "Park Lawn",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 757,
+      "centroid": [
+        -79.48331,
+        43.62472
+      ],
+      "bbox": [
+        -79.49309,
+        43.62025,
+        -79.47645,
+        43.62854
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Park Lawn Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-53",
+      "stationName": "Mimico",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 692,
+      "centroid": [
+        -79.49646,
+        43.61696
+      ],
+      "bbox": [
+        -79.50537,
+        43.61228,
+        -79.48834,
+        43.62202
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Mimico Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-54",
+      "stationName": "Front-Spadina",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 691,
+      "centroid": [
+        -79.39734,
+        43.64271
+      ],
+      "bbox": [
+        -79.40539,
+        43.63815,
+        -79.38879,
+        43.64737
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Front-Spadina Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-55",
+      "stationName": "Bloor-Yonge",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 600,
+      "centroid": [
+        -79.38533,
+        43.67117
+      ],
+      "bbox": [
+        -79.39492,
+        43.66441,
+        -79.37549,
+        43.67779
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bloor-Yonge Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-56",
+      "stationName": "Wellesley",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 602,
+      "centroid": [
+        -79.38222,
+        43.66493
+      ],
+      "bbox": [
+        -79.39128,
+        43.65856,
+        -79.37227,
+        43.67109
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Wellesley Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-57",
+      "stationName": "College",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 603,
+      "centroid": [
+        -79.38175,
+        43.66085
+      ],
+      "bbox": [
+        -79.39128,
+        43.65547,
+        -79.36961,
+        43.66675
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved College Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-58",
+      "stationName": "Bay",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 599,
+      "centroid": [
+        -79.38931,
+        43.66956
+      ],
+      "bbox": [
+        -79.39865,
+        43.66311,
+        -79.37915,
+        43.67685
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bay Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-59",
+      "stationName": "Sherbourne",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 601,
+      "centroid": [
+        -79.37644,
+        43.6723
+      ],
+      "bbox": [
+        -79.38504,
+        43.66633,
+        -79.36747,
+        43.67837
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Sherbourne Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-60",
+      "stationName": "Dundas",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 604,
+      "centroid": [
+        -79.37991,
+        43.65565
+      ],
+      "bbox": [
+        -79.38959,
+        43.64923,
+        -79.36804,
+        43.66222
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Dundas Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-61",
+      "stationName": "Queen",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 605,
+      "centroid": [
+        -79.37873,
+        43.65214
+      ],
+      "bbox": [
+        -79.38768,
+        43.64583,
+        -79.36747,
+        43.65856
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Queen Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-62",
+      "stationName": "King",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 606,
+      "centroid": [
+        -79.37699,
+        43.64877
+      ],
+      "bbox": [
+        -79.38724,
+        43.64246,
+        -79.36559,
+        43.65519
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved King Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-63",
+      "stationName": "Spadina",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 597,
+      "centroid": [
+        -79.4047,
+        43.66667
+      ],
+      "bbox": [
+        -79.41369,
+        43.65902,
+        -79.39706,
+        43.67342
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Spadina Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-64",
+      "stationName": "St George",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 598,
+      "centroid": [
+        -79.40063,
+        43.66796
+      ],
+      "bbox": [
+        -79.40953,
+        43.66012,
+        -79.39069,
+        43.67405
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St George Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-65",
+      "stationName": "Museum",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 612,
+      "centroid": [
+        -79.39347,
+        43.66713
+      ],
+      "bbox": [
+        -79.40252,
+        43.66019,
+        -79.3847,
+        43.67403
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Museum Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-66",
+      "stationName": "Union",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 607,
+      "centroid": [
+        -79.38042,
+        43.64494
+      ],
+      "bbox": [
+        -79.39201,
+        43.6389,
+        -79.3691,
+        43.6509
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Union Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-67",
+      "stationName": "Queens Park",
+      "transitLine": "Rapid Transit (TTC / GO)",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 611,
+      "centroid": [
+        -79.39098,
+        43.65954
+      ],
+      "bbox": [
+        -79.40259,
+        43.65315,
+        -79.38133,
+        43.66611
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Queens Park Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-68",
+      "stationName": "St Patrick",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 610,
+      "centroid": [
+        -79.38881,
+        43.65452
+      ],
+      "bbox": [
+        -79.3999,
+        43.6479,
+        -79.37819,
+        43.66142
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St Patrick Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-69",
+      "stationName": "Osgoode",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 609,
+      "centroid": [
+        -79.387,
+        43.65076
+      ],
+      "bbox": [
+        -79.39871,
+        43.64401,
+        -79.37683,
+        43.65822
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Osgoode Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-70",
+      "stationName": "St Andrew",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 608,
+      "centroid": [
+        -79.3848,
+        43.64654
+      ],
+      "bbox": [
+        -79.39582,
+        43.64025,
+        -79.37341,
+        43.65333
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St Andrew Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-71",
+      "stationName": "Eglinton GO",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 625,
+      "centroid": [
+        -79.23252,
+        43.73975
+      ],
+      "bbox": [
+        -79.2394,
+        43.73319,
+        -79.22478,
+        43.74656
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Eglinton GO Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-72",
+      "stationName": "Sheppard-Yonge",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 725,
+      "centroid": [
+        -79.41058,
+        43.76105
+      ],
+      "bbox": [
+        -79.41903,
+        43.75563,
+        -79.40218,
+        43.76716
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Sheppard-Yonge Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-73",
+      "stationName": "North York Centre",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 726,
+      "centroid": [
+        -79.41171,
+        43.76875
+      ],
+      "bbox": [
+        -79.41685,
+        43.76188,
+        -79.40485,
+        43.77555
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved North York Centre Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-74",
+      "stationName": "Finch",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 727,
+      "centroid": [
+        -79.41595,
+        43.78052
+      ],
+      "bbox": [
+        -79.42396,
+        43.77359,
+        -79.40678,
+        43.78789
+      ],
+      "draftMinFsi": 5.0,
+      "draftMaxHeightM": 95.0,
+      "draftMaxStoreys": 30,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Finch Protected Major Transit Station Area (Urban Growth Centre PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 5.0 FSI, up to ~30 storeys / 95 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-75",
+      "stationName": "Kennedy (Subway)",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 647,
+      "centroid": [
+        -79.26476,
+        43.73298
+      ],
+      "bbox": [
+        -79.27406,
+        43.72683,
+        -79.25596,
+        43.74001
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Kennedy (Subway) Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-76",
+      "stationName": "Don Mills",
+      "transitLine": "Line 4 Sheppard",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 731,
+      "centroid": [
+        -79.34609,
+        43.77423
+      ],
+      "bbox": [
+        -79.35404,
+        43.76743,
+        -79.33932,
+        43.78225
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Don Mills Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-77",
+      "stationName": "Leslie",
+      "transitLine": "Line 4 Sheppard",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 729,
+      "centroid": [
+        -79.36542,
+        43.77163
+      ],
+      "bbox": [
+        -79.37157,
+        43.76658,
+        -79.35815,
+        43.77678
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Leslie Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-78",
+      "stationName": "Bessarion",
+      "transitLine": "Line 4 Sheppard",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 730,
+      "centroid": [
+        -79.37728,
+        43.76965
+      ],
+      "bbox": [
+        -79.38378,
+        43.76492,
+        -79.36975,
+        43.77467
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bessarion Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-79",
+      "stationName": "Bayview",
+      "transitLine": "Line 4 Sheppard",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 728,
+      "centroid": [
+        -79.38884,
+        43.76721
+      ],
+      "bbox": [
+        -79.39626,
+        43.76266,
+        -79.38109,
+        43.77209
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bayview Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-80",
+      "stationName": "Danforth GO",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 623,
+      "centroid": [
+        -79.29801,
+        43.68521
+      ],
+      "bbox": [
+        -79.30608,
+        43.68047,
+        -79.2898,
+        43.69041
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Danforth GO Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-81",
+      "stationName": "Donlands",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 617,
+      "centroid": [
+        -79.33741,
+        43.68104
+      ],
+      "bbox": [
+        -79.34494,
+        43.67519,
+        -79.32988,
+        43.68673
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Donlands Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-82",
+      "stationName": "Bloor GO",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 655,
+      "centroid": [
+        -79.45118,
+        43.65817
+      ],
+      "bbox": [
+        -79.45765,
+        43.65156,
+        -79.44431,
+        43.66458
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bloor GO Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-83",
+      "stationName": "Bloor-Lansdowne GO",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 656,
+      "centroid": [
+        -79.44394,
+        43.65673
+      ],
+      "bbox": [
+        -79.45302,
+        43.65033,
+        -79.43646,
+        43.66282
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Bloor-Lansdowne GO Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-84",
+      "stationName": "St. Clair-Old Weston",
+      "transitLine": "GO Rail",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 630,
+      "centroid": [
+        -79.46677,
+        43.6743
+      ],
+      "bbox": [
+        -79.47478,
+        43.66791,
+        -79.45983,
+        43.68065
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved St. Clair-Old Weston Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-85",
+      "stationName": "York University",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 642,
+      "centroid": [
+        -79.50151,
+        43.77229
+      ],
+      "bbox": [
+        -79.51403,
+        43.76362,
+        -79.49216,
+        43.78159
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved York University Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-86",
+      "stationName": "Pioneer Village",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 643,
+      "centroid": [
+        -79.51472,
+        43.77436
+      ],
+      "bbox": [
+        -79.52184,
+        43.76887,
+        -79.50384,
+        43.77929
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Pioneer Village Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-87",
+      "stationName": "York Mills",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 639,
+      "centroid": [
+        -79.40663,
+        43.74409
+      ],
+      "bbox": [
+        -79.41588,
+        43.73562,
+        -79.39615,
+        43.75332
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved York Mills Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-88",
+      "stationName": "Lawrence West",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 714,
+      "centroid": [
+        -79.44399,
+        43.7171
+      ],
+      "bbox": [
+        -79.45409,
+        43.71039,
+        -79.43352,
+        43.72527
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Lawrence West Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-89",
+      "stationName": "Yorkdale",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 713,
+      "centroid": [
+        -79.44956,
+        43.72316
+      ],
+      "bbox": [
+        -79.4602,
+        43.71616,
+        -79.43726,
+        43.72961
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Yorkdale Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-90",
+      "stationName": "Albion",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 707,
+      "centroid": [
+        -79.58952,
+        43.7417
+      ],
+      "bbox": [
+        -79.60034,
+        43.73501,
+        -79.57841,
+        43.74686
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Albion Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-91",
+      "stationName": "Stevenson",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 706,
+      "centroid": [
+        -79.58905,
+        43.74438
+      ],
+      "bbox": [
+        -79.59718,
+        43.73977,
+        -79.5805,
+        43.7493
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Stevenson Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-92",
+      "stationName": "Westmore",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 708,
+      "centroid": [
+        -79.60155,
+        43.73591
+      ],
+      "bbox": [
+        -79.61012,
+        43.73,
+        -79.59364,
+        43.74369
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 38.0,
+      "draftMaxStoreys": 12,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Westmore Major Transit Station Area (LRT Corridor MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~12 storeys / 38 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-93",
+      "stationName": "Duncanwoods",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 703,
+      "centroid": [
+        -79.55846,
+        43.75034
+      ],
+      "bbox": [
+        -79.56479,
+        43.74486,
+        -79.55171,
+        43.75543
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Duncanwoods Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-94",
+      "stationName": "Milvan Rumike",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 702,
+      "centroid": [
+        -79.55301,
+        43.75066
+      ],
+      "bbox": [
+        -79.56051,
+        43.74465,
+        -79.54538,
+        43.75663
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Milvan Rumike Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-95",
+      "stationName": "Emery",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 701,
+      "centroid": [
+        -79.54672,
+        43.75444
+      ],
+      "bbox": [
+        -79.55666,
+        43.74843,
+        -79.53919,
+        43.75986
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Emery Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-96",
+      "stationName": "Signet Arrow",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 700,
+      "centroid": [
+        -79.53555,
+        43.75349
+      ],
+      "bbox": [
+        -79.54386,
+        43.74597,
+        -79.52913,
+        43.75994
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Signet Arrow Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-97",
+      "stationName": "Norfinch Oakdale",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 699,
+      "centroid": [
+        -79.52499,
+        43.75661
+      ],
+      "bbox": [
+        -79.53153,
+        43.75099,
+        -79.51823,
+        43.76192
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Norfinch Oakdale Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-98",
+      "stationName": "Jane and Finch",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 698,
+      "centroid": [
+        -79.51747,
+        43.7572
+      ],
+      "bbox": [
+        -79.52168,
+        43.74877,
+        -79.51291,
+        43.76595
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Jane and Finch Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-99",
+      "stationName": "Driftwood",
+      "transitLine": "Line 6 Finch West",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 697,
+      "centroid": [
+        -79.5137,
+        43.75813
+      ],
+      "bbox": [
+        -79.51948,
+        43.75078,
+        -79.50582,
+        43.76513
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Driftwood Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-100",
+      "stationName": "Caledonia",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 674,
+      "centroid": [
+        -79.46445,
+        43.69299
+      ],
+      "bbox": [
+        -79.47078,
+        43.68655,
+        -79.45749,
+        43.69897
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Caledonia Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-101",
+      "stationName": "Fairbank",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 675,
+      "centroid": [
+        -79.45075,
+        43.69511
+      ],
+      "bbox": [
+        -79.45934,
+        43.68972,
+        -79.44354,
+        43.69998
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Fairbank Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-102",
+      "stationName": "Oakwood",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 676,
+      "centroid": [
+        -79.44255,
+        43.69635
+      ],
+      "bbox": [
+        -79.44865,
+        43.69082,
+        -79.43668,
+        43.70113
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Oakwood Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-103",
+      "stationName": "Corktown",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 764,
+      "centroid": [
+        -79.36419,
+        43.64997
+      ],
+      "bbox": [
+        -79.37218,
+        43.64266,
+        -79.35456,
+        43.65688
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Corktown Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-104",
+      "stationName": "Moss Park",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 763,
+      "centroid": [
+        -79.36705,
+        43.65547
+      ],
+      "bbox": [
+        -79.37467,
+        43.65051,
+        -79.35852,
+        43.66013
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Moss Park Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-105",
+      "stationName": "King-Bathurst",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 761,
+      "centroid": [
+        -79.40185,
+        43.64507
+      ],
+      "bbox": [
+        -79.41005,
+        43.64038,
+        -79.39403,
+        43.65057
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved King-Bathurst Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-106",
+      "stationName": "Leslieville",
+      "transitLine": "Line 4 Sheppard",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 765,
+      "centroid": [
+        -79.34474,
+        43.66074
+      ],
+      "bbox": [
+        -79.35489,
+        43.65627,
+        -79.33525,
+        43.66586
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Leslieville Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-107",
+      "stationName": "Cosburn",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 766,
+      "centroid": [
+        -79.34843,
+        43.68996
+      ],
+      "bbox": [
+        -79.35597,
+        43.68495,
+        -79.34093,
+        43.69477
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Cosburn Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-108",
+      "stationName": "Thorncliffe Park",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 767,
+      "centroid": [
+        -79.34622,
+        43.70501
+      ],
+      "bbox": [
+        -79.35448,
+        43.69979,
+        -79.33915,
+        43.70992
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Thorncliffe Park Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-109",
+      "stationName": "Flemingdon Park",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 768,
+      "centroid": [
+        -79.33255,
+        43.71517
+      ],
+      "bbox": [
+        -79.33898,
+        43.70674,
+        -79.32589,
+        43.7222
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Flemingdon Park Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-110",
+      "stationName": "Queen-Spadina",
+      "transitLine": "Ontario Line",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 762,
+      "centroid": [
+        -79.39798,
+        43.64886
+      ],
+      "bbox": [
+        -79.4072,
+        43.64345,
+        -79.38825,
+        43.65438
+      ],
+      "draftMinFsi": 6.0,
+      "draftMaxHeightM": 120.0,
+      "draftMaxStoreys": 38,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Queen-Spadina Protected Major Transit Station Area (Downtown & Central Waterfront PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 6.0 FSI, up to ~38 storeys / 120 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-111",
+      "stationName": "Agincourt",
+      "transitLine": "GO Rail",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 694,
+      "centroid": [
+        -79.28394,
+        43.78475
+      ],
+      "bbox": [
+        -79.29455,
+        43.77632,
+        -79.27439,
+        43.79335
+      ],
+      "draftMinFsi": 2.5,
+      "draftMaxHeightM": 36.0,
+      "draftMaxStoreys": 11,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Agincourt Major Transit Station Area (GO Rail MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 2.5 FSI, up to ~11 storeys / 36 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-112",
+      "stationName": "Woodbine",
+      "transitLine": "Line 2 Bloor-Danforth",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 758,
+      "centroid": [
+        -79.59717,
+        43.70545
+      ],
+      "bbox": [
+        -79.60432,
+        43.69979,
+        -79.58922,
+        43.71129
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Woodbine Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-113",
+      "stationName": "Etobicoke North",
+      "transitLine": "GO Rail",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 696,
+      "centroid": [
+        -79.56487,
+        43.70701
+      ],
+      "bbox": [
+        -79.57275,
+        43.69986,
+        -79.55686,
+        43.71337
+      ],
+      "draftMinFsi": 2.5,
+      "draftMaxHeightM": 36.0,
+      "draftMaxStoreys": 11,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Etobicoke North Major Transit Station Area (GO Rail MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 2.5 FSI, up to ~11 storeys / 36 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-114",
+      "stationName": "Weston",
+      "transitLine": "GO Rail",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 695,
+      "centroid": [
+        -79.5134,
+        43.70047
+      ],
+      "bbox": [
+        -79.52178,
+        43.69551,
+        -79.50647,
+        43.70474
+      ],
+      "draftMinFsi": 2.5,
+      "draftMaxHeightM": 36.0,
+      "draftMaxStoreys": 11,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Weston Major Transit Station Area (GO Rail MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 2.5 FSI, up to ~11 storeys / 36 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-115",
+      "stationName": "King-Liberty",
+      "transitLine": "Rapid Transit (TTC / GO)",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 687,
+      "centroid": [
+        -79.42026,
+        43.64223
+      ],
+      "bbox": [
+        -79.42875,
+        43.63712,
+        -79.41097,
+        43.64748
+      ],
+      "draftMinFsi": 3.0,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved King-Liberty Protected Major Transit Station Area (GO Rail / Regional Transit PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.0 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-116",
+      "stationName": "Eglinton West",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 716,
+      "centroid": [
+        -79.43777,
+        43.69919
+      ],
+      "bbox": [
+        -79.44615,
+        43.69424,
+        -79.42977,
+        43.70401
+      ],
+      "draftMinFsi": 4.0,
+      "draftMaxHeightM": 65.0,
+      "draftMaxStoreys": 20,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Eglinton West Protected Major Transit Station Area (Subway / Ontario Line PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 4.0 FSI, up to ~20 storeys / 65 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-117",
+      "stationName": "Keelesdale",
+      "transitLine": "Line 5 Eglinton",
+      "mtsaType": "Protected Major Transit Station Area",
+      "saspNo": 673,
+      "centroid": [
+        -79.47504,
+        43.69029
+      ],
+      "bbox": [
+        -79.48436,
+        43.68262,
+        -79.46868,
+        43.69716
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 50.0,
+      "draftMaxStoreys": 16,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Keelesdale Protected Major Transit Station Area (LRT / Subway Corridor PMTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~16 storeys / 50 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-118",
+      "stationName": "Wilson",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 712,
+      "centroid": [
+        -79.45172,
+        43.73527
+      ],
+      "bbox": [
+        -79.46266,
+        43.72832,
+        -79.44091,
+        43.74138
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Wilson Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-119",
+      "stationName": "Sheppard West",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 711,
+      "centroid": [
+        -79.46305,
+        43.74963
+      ],
+      "bbox": [
+        -79.47417,
+        43.74331,
+        -79.45328,
+        43.7575
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Sheppard West Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    },
+    {
+      "id": "mtsa-120",
+      "stationName": "Downsview Park",
+      "transitLine": "Line 1 Yonge-University",
+      "mtsaType": "Major Transit Station Area",
+      "saspNo": 732,
+      "centroid": [
+        -79.47836,
+        43.75241
+      ],
+      "bbox": [
+        -79.48834,
+        43.74628,
+        -79.46732,
+        43.75827
+      ],
+      "draftMinFsi": 3.5,
+      "draftMaxHeightM": 48.0,
+      "draftMaxStoreys": 15,
+      "effectiveStatus": "Draft Dec 2026 MTSA / Minister-Approved Official Plan SASP",
+      "summaryNote": "Within the Minister-approved Downsview Park Major Transit Station Area (Subway / Rapid Transit MTSA). Draft Dec 2026 MTSA implementing zoning proposes higher as-of-right transit-supportive densities (target minimum 3.5 FSI, up to ~15 storeys / 48 m near the station core), subject to City Council adoption of implementing By-law 569-2013 amendments."
+    }
+  ],
+  "tocStations": [
+    {
+      "id": "toc-1",
+      "stationName": "Bloor-Lansdowne GO Station",
+      "transitLine": "Barrie",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.445,
+        43.6575
+      ]
+    },
+    {
+      "id": "toc-2",
+      "stationName": "Park Lawn GO",
+      "transitLine": "Lakeshore West",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.48377,
+        43.62622
+      ]
+    },
+    {
+      "id": "toc-3",
+      "stationName": "Scarborough GO",
+      "transitLine": "Lakeshore East",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.25745,
+        43.71642
+      ]
+    },
+    {
+      "id": "toc-4",
+      "stationName": "Corktown First Parliament - Site B (North)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.36356,
+        43.65193
+      ]
+    },
+    {
+      "id": "toc-5",
+      "stationName": "Corktown First Parliament - Site F (South)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.36308,
+        43.65073
+      ]
+    },
+    {
+      "id": "toc-6",
+      "stationName": "Exhibition - Site A",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.41903,
+        43.63668
+      ]
+    },
+    {
+      "id": "toc-7",
+      "stationName": "Exhibition - Site B",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.42038,
+        43.63637
+      ]
+    },
+    {
+      "id": "toc-8",
+      "stationName": "King-Bathurst - Site B (North)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.40218,
+        43.64441
+      ]
+    },
+    {
+      "id": "toc-9",
+      "stationName": "King-Bathurst - Site D (South)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.40216,
+        43.64363
+      ]
+    },
+    {
+      "id": "toc-10",
+      "stationName": "Queen-Spadina- Site E (North)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.39618,
+        43.64923
+      ]
+    },
+    {
+      "id": "toc-11",
+      "stationName": "Queen-Spadina- Site F (South)",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.39682,
+        43.64842
+      ]
+    },
+    {
+      "id": "toc-12",
+      "stationName": "East Harbour",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.34544,
+        43.65393
+      ]
+    },
+    {
+      "id": "toc-13",
+      "stationName": "Highway 27 - Woodbine GO Station",
+      "transitLine": "Kitchener",
+      "status": "Under Review",
+      "centroid": [
+        -79.59737,
+        43.70617
+      ]
+    },
+    {
+      "id": "toc-14",
+      "stationName": "Gerrard-Carlaw North",
+      "transitLine": "Ontario Line",
+      "status": "Zoning Approved",
+      "centroid": [
+        -79.34216,
+        43.66895
+      ]
+    },
+    {
+      "id": "toc-15",
+      "stationName": "Gerrard-Carlaw South (Site A)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34349,
+        43.66507
+      ]
+    },
+    {
+      "id": "toc-16",
+      "stationName": "Gerrard-Carlaw South (Site B)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34254,
+        43.6657
+      ]
+    },
+    {
+      "id": "toc-17",
+      "stationName": "Thorncliffe Park (Site A)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.35293,
+        43.70321
+      ]
+    },
+    {
+      "id": "toc-18",
+      "stationName": "Thorncliffe Park (Site B)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.3524,
+        43.70357
+      ]
+    },
+    {
+      "id": "toc-19",
+      "stationName": "Thorncliffe Park (Site C)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.35182,
+        43.70398
+      ]
+    },
+    {
+      "id": "toc-20",
+      "stationName": "Thorncliffe Park (Site E)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.35063,
+        43.70515
+      ]
+    },
+    {
+      "id": "toc-21",
+      "stationName": "Thorncliffe Park (Site F)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.35049,
+        43.70582
+      ]
+    },
+    {
+      "id": "toc-22",
+      "stationName": "Thorncliffe Park (Site F)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.35002,
+        43.70558
+      ]
+    },
+    {
+      "id": "toc-23",
+      "stationName": "Thorncliffe Park (Site H)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34956,
+        43.70628
+      ]
+    },
+    {
+      "id": "toc-24",
+      "stationName": "Cosburn (North Site)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34932,
+        43.68981
+      ]
+    },
+    {
+      "id": "toc-25",
+      "stationName": "Cosburn (South Site)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34891,
+        43.68889
+      ]
+    },
+    {
+      "id": "toc-26",
+      "stationName": "Eastern",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34693,
+        43.65689
+      ]
+    },
+    {
+      "id": "toc-27",
+      "stationName": "Lawrence East (Site A)",
+      "transitLine": "Scarborough Subway Extension",
+      "status": "Under Review",
+      "centroid": [
+        -79.24493,
+        43.75524
+      ]
+    },
+    {
+      "id": "toc-28",
+      "stationName": "Lawrence East (Site B)",
+      "transitLine": "Scarborough Subway Extension",
+      "status": "Under Review",
+      "centroid": [
+        -79.24463,
+        43.75468
+      ]
+    },
+    {
+      "id": "toc-29",
+      "stationName": "Pape (Site A)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34382,
+        43.67938
+      ]
+    },
+    {
+      "id": "toc-30",
+      "stationName": "Pape (Site B)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34355,
+        43.67985
+      ]
+    },
+    {
+      "id": "toc-31",
+      "stationName": "Pape (Site C)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34418,
+        43.67966
+      ]
+    },
+    {
+      "id": "toc-32",
+      "stationName": "Pape (Site D)",
+      "transitLine": "Ontario Line",
+      "status": "Under Review",
+      "centroid": [
+        -79.34428,
+        43.68044
+      ]
+    },
+    {
+      "id": "toc-33",
+      "stationName": "Martin Grove",
+      "transitLine": "Eglinton Crosstown West Extension",
+      "status": "Under Review",
+      "centroid": [
+        -79.56201,
+        43.67528
+      ]
+    },
+    {
+      "id": "toc-34",
+      "stationName": "Islington (West)",
+      "transitLine": "Eglinton Crosstown West Extension",
+      "status": "Early Planning",
+      "centroid": [
+        -79.54455,
+        43.67902
+      ]
+    },
+    {
+      "id": "toc-35",
+      "stationName": "Islington (East)",
+      "transitLine": "Eglinton Crosstown West Extension",
+      "status": "Early Planning",
+      "centroid": [
+        -79.54071,
+        43.6799
+      ]
+    },
+    {
+      "id": "toc-36",
+      "stationName": "Royal York",
+      "transitLine": "Eglinton Crosstown West Extension",
+      "status": "Early Planning",
+      "centroid": [
+        -79.52892,
+        43.68226
+      ]
+    },
+    {
+      "id": "toc-37",
+      "stationName": "Guildwood GO Station",
+      "transitLine": "Lakeshore East",
+      "status": "Under Review",
+      "centroid": [
+        -79.19901,
+        43.7554
+      ]
+    }
+  ]
+}

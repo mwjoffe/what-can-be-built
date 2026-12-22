@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-22T13:31:38.988069+00:00",
+  "datasets": {
+    "massing_3d": {
+      "packageId": "3d-massing",
+      "title": "3D Massing",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/3d-massing/",
+      "resourceName": "3DMassingShapefile_2026_WGS84.zip",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/387b2e3b-2a76-4199-8b3b-0b7d22e2ec10/resource/41b2075d-1aad-4b17-9f61-7bf2de404cd8/download/3dmassingshapefile_2026_wgs84.zip",
+      "format": "SHP",
+      "lastModified": "2026-12-09T21:15:20",
+      "lastRefreshed": "2026-12-09 21:15:54",
+      "localFile": "data/raw/3DMassingShapefile_2026_WGS84.zip"
+    },
+    "neighbourhoods": {
+      "packageId": "neighbourhoods",
+      "title": "Neighbourhoods",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/neighbourhoods/",
+      "resourceName": "Neighbourhoods - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/fc443770-ef0a-4025-9c2c-2cb558bfab00/resource/0719053b-28b7-48ea-b863-068823a93aaa/download/neighbourhoods-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-12-17T19:34:58.203209",
+      "lastRefreshed": "2026-12-17 19:35:53.16601",
+      "localFile": "data/raw/neighbourhoods-4326.geojson"
+    },
+    "zoning_area": {
+      "packageId": "zoning-by-law",
+      "title": "Zoning By-law",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/zoning-by-law/",
+      "resourceName": "Zoning Area - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/34927e44-fc11-4336-a8aa-a0dfb27658b7/resource/d75fa1ed-cd04-4a0b-bb6d-2b928ffffa6e/download/zoning-area-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-11-23T21:18:49.076256",
+      "lastRefreshed": "2026-11-23 21:22:52.342802",
+      "localFile": "data/raw/zoning-area-4326.geojson"
+    },
+    "zoning_height": {
+      "packageId": "zoning-by-law",
+      "title": "Zoning By-law",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/zoning-by-law/",
+      "resourceName": "Zoning Height Overlay - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/34927e44-fc11-4336-a8aa-a0dfb27658b7/resource/eec27e60-7c2d-4c46-8fa1-b64f441bcc39/download/zoning-height-overlay-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-11-23T21:20:43.193708",
+      "lastRefreshed": "2026-11-23 21:22:52.342802",
+      "localFile": "data/raw/zoning-height-overlay-4326.geojson"
+    },
+    "zoning_lot_coverage": {
+      "packageId": "zoning-by-law",
+      "title": "Zoning By-law",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/zoning-by-law/",
+      "resourceName": "Zoning Lot Coverage Overlay - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/34927e44-fc11-4336-a8aa-a0dfb27658b7/resource/d8a64423-8754-46f3-aa28-d78d1b639ed6/download/zoning-lot-coverage-overlay-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-11-23T21:21:14.121406",
+      "lastRefreshed": "2026-11-23 21:22:52.342802",
+      "localFile": "data/raw/zoning-lot-coverage-overlay-4326.geojson"
+    },
+    "mtsa_delineations": {
+      "packageId": "minister-approved-major-transit-station-areas",
+      "title": "Minister-Approved Major Transit Station Areas",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/minister-approved-major-transit-station-areas/",
+      "resourceName": "Major Transit Station Area Delineations",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/f7128f82-810d-4677-8166-8892f51969d3/resource/2b66ca26-b345-4e62-8568-dcd2cd6c3f91/download/majortransitstationareadelinations_jan2026.shp.zip",
+      "format": "ZIP",
+      "lastModified": "2026-02-03T16:36:22.497697",
+      "lastRefreshed": "2026-02-03 16:36:22.497697",
+      "localFile": "data/raw/mtsa_delineations_jan2026.zip"
+    },
+    "toc_stations": {
+      "packageId": "transit-oriented-communities",
+      "title": "Transit Oriented Communities",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/transit-oriented-communities/",
+      "resourceName": "Stations - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/45dfcb47-6d90-4a94-9844-9a67341ebe71/resource/6a4a69cb-01a3-46a5-966a-58c59af2cd39/download/stations-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-11-23T21:27:50.166025",
+      "lastRefreshed": "2026-11-23 21:27:53.174775",
+      "localFile": "data/raw/toc-stations-4326.geojson"
+    },
+    "toc_areas": {
+      "packageId": "transit-oriented-communities",
+      "title": "Transit Oriented Communities",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/transit-oriented-communities/",
+      "resourceName": "Areas - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/45dfcb47-6d90-4a94-9844-9a67341ebe71/resource/8dee3f49-58fc-41ce-83bc-bbad8a504823/download/areas-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-05-22T15:54:51.444712",
+      "lastRefreshed": "2026-11-23 21:27:53.174775",
+      "localFile": "data/raw/toc-areas-4326.geojson"
+    },
+    "ttc_subway": {
+      "packageId": "ttc-subway-shapefiles",
+      "title": "TTC Subway Shapefiles",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/ttc-subway-shapefiles/",
+      "resourceName": "ttc-subway-shapefile-wgs84",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/c01c6d71-de1f-493d-91ba-364ce64884ac/resource/7d68bb52-3285-45d7-a248-7748cb47f6ce/download/ttc-subway-shapefile-wgs84.zip",
+      "format": "SHP",
+      "lastModified": "2019-07-23T18:13:00.719515",
+      "lastRefreshed": "2019-07-23 18:13:00.719515",
+      "localFile": "data/raw/ttc-subway-shapefile-wgs84.zip"
+    },
+    "green_spaces": {
+      "packageId": "green-spaces",
+      "title": "Green Spaces",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/green-spaces/",
+      "resourceName": "Green Spaces - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/9a284a84-b9ff-484b-9e30-82f22c1780b9/resource/7a26629c-b642-4093-b33c-a5a21e4f3d22/download/green-spaces-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-12-17T17:49:09.510103",
+      "lastRefreshed": "2026-12-17 17:49:13.161394",
+      "localFile": "data/raw/green-spaces-4326.geojson"
+    },
+    "ravines": {
+      "packageId": "ravine-natural-feature-protection-area",
+      "title": "Ravine & Natural Feature Protection area",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/ravine-natural-feature-protection-area/",
+      "resourceName": "ravine-natural-feature-protection-area-wgs84",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/204a7e54-8963-4e35-992e-5f21544ef595/resource/bb81bb0f-f88a-4f3e-bca7-a328154ba31b/download/ravine-natural-feature-protection-area-wgs84.zip",
+      "format": "SHP",
+      "lastModified": "2019-07-23T17:55:54.202838",
+      "lastRefreshed": "2019-07-23 17:55:54.202838",
+      "localFile": "data/raw/ravine-wgs84.zip"
+    },
+    "waterbodies": {
+      "packageId": "topographic-mapping-waterbodies-and-rivers",
+      "title": "Topographic Mapping \u2013 Waterbodies & Rivers",
+      "datasetPageUrl": "https://open.toronto.ca/dataset/topographic-mapping-waterbodies-and-rivers/",
+      "resourceName": "Water Body - 4326.geojson",
+      "resourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/f352a9e9-4077-4c59-b0a9-f35a56fb24be/resource/41ab6d6b-72ac-4711-a540-7ea4e8589a36/download/water-body-4326.geojson",
+      "format": "GeoJSON",
+      "lastModified": "2026-09-22T19:08:23.505898",
+      "lastRefreshed": "2026-09-22 19:08:26.598975",
+      "localFile": "data/raw/water-body-4326.geojson"
+    }
+  }
+}

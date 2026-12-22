@@ -39,3 +39,7 @@ python3 scripts/02_build_massing.py
 ```
 
 The other reproducible pipeline scripts are `scripts/03_build_base_and_civic.py` and `scripts/04_verify_lookup.ts`.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Underlying municipal datasets are provided by the City of Toronto Open Data Portal under the Open Government Licence – Toronto.

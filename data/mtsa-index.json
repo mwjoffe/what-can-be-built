@@ -1170,7 +1170,7 @@
     {
       "id": "mtsa-54",
       "stationName": "Front-Spadina",
-      "transitLine": "Line 2 Bloor-Danforth",
+      "transitLine": "Ontario Line",
       "mtsaType": "Protected Major Transit Station Area",
       "saspNo": 691,
       "centroid": [
@@ -1456,7 +1456,7 @@
     {
       "id": "mtsa-67",
       "stationName": "Queens Park",
-      "transitLine": "Rapid Transit (TTC / GO)",
+      "transitLine": "Line 1 Yonge-University",
       "mtsaType": "Protected Major Transit Station Area",
       "saspNo": 611,
       "centroid": [
@@ -2314,7 +2314,7 @@
     {
       "id": "mtsa-106",
       "stationName": "Leslieville",
-      "transitLine": "Line 4 Sheppard",
+      "transitLine": "Ontario Line",
       "mtsaType": "Protected Major Transit Station Area",
       "saspNo": 765,
       "centroid": [
@@ -2512,7 +2512,7 @@
     {
       "id": "mtsa-115",
       "stationName": "King-Liberty",
-      "transitLine": "Rapid Transit (TTC / GO)",
+      "transitLine": "GO Rail / Ontario Line",
       "mtsaType": "Protected Major Transit Station Area",
       "saspNo": 687,
       "centroid": [

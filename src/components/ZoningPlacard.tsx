@@ -202,7 +202,9 @@ export function ZoningPlacard({
                   </div>
                   {result.inForce.maxHeightM !== null && (
                     <div className="fact-row">
-                      <dt className="fact-key">Max Height</dt>
+                      <dt className="fact-key">
+                        {result.inForce.exceptionNumber ? 'Base Height' : 'Max Height'}
+                      </dt>
                       <dd className="fact-value tabular-nums">
                         {formatNumber(result.inForce.maxHeightM, ' m')}
                         {result.inForce.maxStoreys !== null

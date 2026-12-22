@@ -212,10 +212,14 @@ function buildParcelPlacard(
           ? ` (approximately ${zoning.facts.maxStoreys} ${zoning.facts.maxStoreys === 1 ? 'storey' : 'storeys'})`
           : '';
       if (zoning.provenance.heightSource === 'overlay') {
-        parts.push(`a maximum height of ${h} m${storeyClause}`);
+        if (zoning.facts.exceptionNumber) {
+          parts.push(`a base mapped height of ${h} m${storeyClause}`);
+        } else {
+          parts.push(`a maximum height of ${h} m${storeyClause}`);
+        }
       } else {
         parts.push(
-          `a baseline maximum height of ${h} m${storeyClause} under the general zone standard`
+          `a general zone baseline of ${h} m${storeyClause} (no parcel height overlay mapped)`
         );
       }
     }

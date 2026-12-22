@@ -87,8 +87,8 @@ def infer_transit_line(station_name: str, lat: float, lng: float) -> str:
     line4_stations = {"bayview", "bessarion", "leslie", "don mills"}
     ontario_line_stations = {
         "exhibition", "king-bathurst", "queen-spadina", "corktown", "moss park",
-        "east harbour", "riverside-leslieville", "gerrard", "cosburn",
-        "thorncliffe park", "flemingdon park",
+        "east harbour", "riverside-leslieville", "leslieville", "gerrard", "cosburn",
+        "thorncliffe park", "flemingdon park", "front-spadina",
     }
     line2_stations = {
         "kipling", "islington", "royal york", "old mill", "jane", "runnymede",
@@ -102,15 +102,17 @@ def infer_transit_line(station_name: str, lat: float, lng: float) -> str:
         "finch", "north york centre", "sheppard-yonge", "york mills", "lawrence",
         "eglinton", "davisville", "st clair", "summerhill", "rosedale", "wellesley",
         "college", "dundas", "tmu", "queen", "king", "union", "st andrew", "osgoode",
-        "st patrick", "queen's park", "museum", "dupont", "st clair west",
+        "st patrick", "queen's park", "queens park", "museum", "dupont", "st clair west",
         "eglinton west", "glencairn", "lawrence west", "yorkdale", "wilson",
         "sheppard west", "downsview park", "finch west", "york university",
         "pioneer village",
     }
+    if n == "king-liberty":
+        return "GO Rail / Ontario Line"
     if " go" in n or "go " in n or "mimico" in n or "long branch" in n or "danforth" in n or "scarborough" == n or "eglinton go" in n or "guildwood" in n or "rouge hill" in n or "agincourt" in n or "milliken" in n or "oriole" in n or "old cummer" in n or "weston" in n or "etobicoke north" in n or "bloor" == n or "park lawn" in n:
         return "GO Rail"
     for s in ontario_line_stations:
-        if s in n:
+        if s == n or s in n:
             return "Ontario Line"
     for s in line5_stations:
         if s in n:
@@ -119,7 +121,7 @@ def infer_transit_line(station_name: str, lat: float, lng: float) -> str:
         if s in n:
             return "Line 6 Finch West"
     for s in line4_stations:
-        if s in n:
+        if s == n or (len(s) > 6 and s in n):
             return "Line 4 Sheppard"
     for s in line1_stations:
         if s == n or (len(s) > 5 and s in n):

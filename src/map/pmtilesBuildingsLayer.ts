@@ -3,6 +3,7 @@ import { MVTLayer } from '@deck.gl/geo-layers';
 import { PolygonLayer } from '@deck.gl/layers';
 import { MVTLoader } from '@loaders.gl/mvt';
 import type { Feature, Geometry } from 'geojson';
+import { PMTiles } from 'pmtiles';
 import { CLAY_BUILDING_MATERIAL, CLAY_PALETTE, getClayBuildingColor } from './palette';
 
 export interface BuildingTileBounds {
@@ -150,6 +151,18 @@ const getBuildingFillColor = (
   info: unknown
 ) => getClayBuildingColor(getFeatureColorSeed(f, info as AccessorInfo));
 
+const IS_STATIC = import.meta.env.VITE_STATIC === 'true';
+const BASE_URL = import.meta.env.BASE_URL || '/';
+const PMTILES_URL = `${BASE_URL}data/toronto-buildings.pmtiles`;
+
+let staticArchive: PMTiles | null = null;
+export function getStaticPmtilesArchive(): PMTiles {
+  if (!staticArchive) {
+    staticArchive = new PMTiles(PMTILES_URL);
+  }
+  return staticArchive;
+}
+
 async function fetchBuildingTile(
   url: string,
   context: {
@@ -165,11 +178,18 @@ async function fetchBuildingTile(
   const y = Number(match[3]);
 
   try {
-    const res = await fetch(url, { signal: context.signal });
-    if (res.status === 204 || !res.ok) {
-      return null;
+    let buffer: ArrayBuffer | null = null;
+    if (IS_STATIC) {
+      const tile = await getStaticPmtilesArchive().getZxy(z, x, y, context.signal);
+      if (tile?.data && tile.data.byteLength > 0) {
+        buffer = tile.data;
+      }
+    } else {
+      const res = await fetch(url, { signal: context.signal });
+      if (res.status !== 204 && res.ok) {
+        buffer = await res.arrayBuffer();
+      }
     }
-    const buffer = await res.arrayBuffer();
     if (!buffer || buffer.byteLength === 0) {
       return null;
     }

@@ -655,8 +655,9 @@ function preservesFootnotes(candidate: string, baseline: string): boolean {
 async function tryRefineWithLlm(
   deterministicText: string
 ): Promise<string | null> {
-  const geminiKey = process.env.GEMINI_API_KEY?.trim();
-  const openaiKey = process.env.OPENAI_API_KEY?.trim();
+  const env = typeof process !== 'undefined' ? process.env : undefined;
+  const geminiKey = env?.GEMINI_API_KEY?.trim();
+  const openaiKey = env?.OPENAI_API_KEY?.trim();
   if (!geminiKey && !openaiKey) return null;
 
   const systemPrompt =

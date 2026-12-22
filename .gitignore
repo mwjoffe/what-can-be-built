@@ -10,6 +10,10 @@ data/raw/
 data/processed/
 data/buildings.sqlite
 data/buildings.sqlite-*
+public/data/zoning-grid/
+public/data/stations.json
+public/data/zba-index.json
+public/data/neighbourhoods-index.json
 *.zip
 *.tar.gz
 *.shp

@@ -23,9 +23,11 @@ import {
   createClayMapStyle,
 } from './mapStyle';
 import { CLAY_PALETTE } from './palette';
+import { loadStaticStations } from '../lib/staticLookup';
 import {
   type BuildingTileBounds,
   createClayBuildingsLayer,
+  getStaticPmtilesArchive,
 } from './pmtilesBuildingsLayer';
 import {
   type ClayLightingController,
@@ -355,25 +357,28 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
         // Ignore if sky API is unsupported in a headless WebGL environment
       }
 
+      const dataBase = `${import.meta.env.BASE_URL || '/'}data/`;
+      const isStatic = import.meta.env.VITE_STATIC === 'true';
+
       // Hydrate local Toronto GeoJSON layers in parallel
-      void loadGeoJsonSource(map, 'water', '/data/water.geojson', abortController.signal);
-      void loadGeoJsonSource(map, 'parks', '/data/parks.geojson', abortController.signal);
+      void loadGeoJsonSource(map, 'water', `${dataBase}water.geojson`, abortController.signal);
+      void loadGeoJsonSource(map, 'parks', `${dataBase}parks.geojson`, abortController.signal);
       void loadGeoJsonSource(
         map,
         'transit-lines',
-        '/data/transit-lines.geojson',
+        `${dataBase}transit-lines.geojson`,
         abortController.signal
       );
       void loadGeoJsonSource(
         map,
         'mtsa-walksheds',
-        '/data/mtsa-walksheds.geojson',
+        `${dataBase}mtsa-walksheds.geojson`,
         abortController.signal
       );
       void loadGeoJsonSource(
         map,
         'neighbourhoods',
-        '/data/neighbourhoods.geojson',
+        `${dataBase}neighbourhoods.geojson`,
         abortController.signal
       ).then((fc) => {
         if (fc?.features) {
@@ -397,36 +402,57 @@ export const ClayMap = forwardRef<ClayMapHandle, ClayMapProps>(function ClayMap(
         }
       });
 
-      void fetch('/api/stations', { signal: abortController.signal })
-        .then((res) => (res.ok ? res.json() : []))
-        .then((list: StationLabelDatum[]) => {
+      if (isStatic) {
+        void loadStaticStations().then((list) => {
           if (!abortController.signal.aborted && Array.isArray(list)) {
             setStations(list);
           }
-        })
-        .catch(() => {
-          // Non-fatal
         });
-
-      // Probe server-side MVT building tile metadata for exact minZoom/maxZoom
-      void fetch(BUILDINGS_METADATA_URL, { signal: abortController.signal })
-        .then((res) => (res.ok ? res.json() : null))
-        .then((meta: { ready?: boolean; minZoom?: number; maxZoom?: number } | null) => {
-          if (abortController.signal.aborted) return;
-          if (meta?.ready) {
-            const minZoom = Number.isFinite(meta.minZoom) ? Number(meta.minZoom) : 10;
-            const maxZoom = Number.isFinite(meta.maxZoom) ? Number(meta.maxZoom) : 15;
-            setTileBounds({ minZoom, maxZoom });
+        void getStaticPmtilesArchive()
+          .getHeader()
+          .then((header) => {
+            if (abortController.signal.aborted) return;
+            setTileBounds({
+              minZoom: Number.isFinite(header.minZoom) ? Number(header.minZoom) : 10,
+              maxZoom: Number.isFinite(header.maxZoom) ? Number(header.maxZoom) : 15,
+            });
             setTilesReady(true);
-          } else {
-            setTilesReady(false);
-          }
-        })
-        .catch(() => {
-          if (!abortController.signal.aborted) {
-            setTilesReady(false);
-          }
-        });
+          })
+          .catch(() => {
+            if (!abortController.signal.aborted) setTilesReady(false);
+          });
+      } else {
+        void fetch('/api/stations', { signal: abortController.signal })
+          .then((res) => (res.ok ? res.json() : []))
+          .then((list: StationLabelDatum[]) => {
+            if (!abortController.signal.aborted && Array.isArray(list)) {
+              setStations(list);
+            }
+          })
+          .catch(() => {
+            // Non-fatal
+          });
+
+        // Probe server-side MVT building tile metadata for exact minZoom/maxZoom
+        void fetch(BUILDINGS_METADATA_URL, { signal: abortController.signal })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((meta: { ready?: boolean; minZoom?: number; maxZoom?: number } | null) => {
+            if (abortController.signal.aborted) return;
+            if (meta?.ready) {
+              const minZoom = Number.isFinite(meta.minZoom) ? Number(meta.minZoom) : 10;
+              const maxZoom = Number.isFinite(meta.maxZoom) ? Number(meta.maxZoom) : 15;
+              setTileBounds({ minZoom, maxZoom });
+              setTilesReady(true);
+            } else {
+              setTilesReady(false);
+            }
+          })
+          .catch(() => {
+            if (!abortController.signal.aborted) {
+              setTilesReady(false);
+            }
+          });
+      }
 
       // Optionally layer hairline engraved street traces when online
       void attachOptionalEngravedRoads(map, abortController.signal);

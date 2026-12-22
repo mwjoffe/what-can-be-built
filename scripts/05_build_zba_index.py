@@ -50,7 +50,8 @@ def make_mtm10_to_wgs84():
     try:
         from pyproj import Transformer
 
-        transformer = Transformer.from_crs("EPSG:2952", "EPSG:4326", always_xy=True)
+        # City of Toronto development-applications.csv X/Y is NAD27 / MTM Zone 10 (EPSG:2019)
+        transformer = Transformer.from_crs("EPSG:2019", "EPSG:4326", always_xy=True)
         return lambda x, y: transformer.transform(x, y)
     except Exception:
         # Pure-Python Transverse Mercator inverse for NAD83 / MTM Zone 10 (EPSG:2952)

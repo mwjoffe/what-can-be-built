@@ -51,6 +51,20 @@ export interface NeighbourhoodSummary {
   hasMtsa: boolean;
 }
 
+export interface ZbaAmendment {
+  applicationNumber: string;
+  address: string;
+  dateSubmitted: string;
+  status: string;
+  statusGroup: 'approved' | 'closed' | 'active';
+  storeys: number | null;
+  heightM: number | null;
+  heightExplicit: boolean;
+  url: string;
+  distanceM: number;
+  description: string;
+}
+
 export interface LookupResult {
   kind: 'parcel' | 'neighbourhood' | 'park' | 'water' | 'outside_toronto';
   title: string;
@@ -62,6 +76,7 @@ export interface LookupResult {
   envelope: EnvelopeGeometry | null;
   existingHeightM?: number | null;
   blockTallestHeightM?: number | null;
+  zbaAmendment?: ZbaAmendment | null;
   placardText: string;
   citations: Citation[];
   dataTimestamp: string;

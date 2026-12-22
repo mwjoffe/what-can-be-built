@@ -3,6 +3,7 @@ import type {
   DraftMtsaFacts,
   LookupResult,
   NeighbourhoodSummary,
+  ZbaAmendment,
 } from '../src/types/civic.ts';
 import {
   BYLAW_569_2013_URL,
@@ -18,6 +19,7 @@ export interface PlacardInput {
   draftMtsa: DraftMtsaFacts | null;
   citations: Citation[];
   existingHeightM?: number | null;
+  zbaAmendment?: ZbaAmendment | null;
   parkName?: string | null;
   isRavine?: boolean;
   waterName?: string | null;
@@ -263,6 +265,41 @@ function buildParcelPlacard(
         'No explicit height or lot-coverage overlay is recorded in this dataset; development limits depend on the governing zone text and any site-specific exceptions.'
       );
     }
+  }
+
+  // Sentence 2b: Site-specific Zoning By-law Amendment (OZ) from Development Applications
+  if (input.zbaAmendment) {
+    const zba = input.zbaAmendment;
+    const zbaCiteId = ensureCitation(
+      citations,
+      (c) =>
+        c.url.includes('development-applications') ||
+        c.url.includes('app.toronto.ca/AIC'),
+      {
+        label: `Development Application ${zba.applicationNumber}`,
+        url: zba.url || 'https://open.toronto.ca/dataset/development-applications/',
+        datasetName: 'Development Applications (OZ)',
+        lastUpdated: '2026-12-22',
+      }
+    );
+    const htParts: string[] = [];
+    if (zba.storeys !== null) htParts.push(`${zba.storeys} storeys`);
+    if (zba.heightM !== null) {
+      htParts.push(
+        zba.heightExplicit
+          ? `${formatNumber(zba.heightM)} m`
+          : `~${formatNumber(zba.heightM)} m`
+      );
+    }
+    const statusLabel =
+      zba.statusGroup === 'approved'
+        ? zba.status
+        : zba.statusGroup === 'closed'
+          ? 'closed (check final by-law status)'
+          : zba.status.toLowerCase();
+    sentences.push(
+      `A nearby Zoning By-law Amendment file (${zba.applicationNumber} at ${zba.address}, ${zba.dateSubmitted}) records a ${htParts.join(' / ')} proposal — status: ${statusLabel} [${zbaCiteId}].`
+    );
   }
 
   // Sentence 3: In-force vs Draft Dec 2026 MTSA / PMTSA transit-area rules

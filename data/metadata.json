@@ -132,6 +132,13 @@
       "lastModified": "2026-09-22T19:08:23.505898",
       "lastRefreshed": "2026-09-22 19:08:26.598975",
       "localFile": "data/raw/water-body-4326.geojson"
+    },
+    "development_applications": {
+      "title": "Development Applications (Zoning By-law Amendments)",
+      "url": "https://open.toronto.ca/dataset/development-applications/",
+      "resource": "Development Applications.csv",
+      "last_modified": "2026-12-22T07:25:46",
+      "oz_record_count": 1578
     }
   }
 }

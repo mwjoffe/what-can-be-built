@@ -447,7 +447,7 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
     }
 
     // Case 4: Standard parcel lookup
-    const envelope = raw.envelope
+    const baseEnvelope = raw.envelope
       ? buildEnvelopeGeometry(
           raw.envelope.footprint,
           resolvedZoning,
@@ -456,6 +456,15 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
           raw.envelope.baseElevationM
         ) ?? raw.envelope
       : null;
+
+    const zba = raw.zbaAmendment ?? null;
+    const envelope =
+      baseEnvelope &&
+      zba?.heightM &&
+      zba.heightM > baseEnvelope.inForceHeightM + 1.5 &&
+      (baseEnvelope.draftHeightM === null || zba.heightM > baseEnvelope.draftHeightM)
+        ? { ...baseEnvelope, draftHeightM: Math.round(zba.heightM) }
+        : baseEnvelope;
 
     const placard = await generatePlacard({
       kind: 'parcel',
@@ -466,6 +475,7 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
       zoning: resolvedZoning,
       draftMtsa,
       existingHeightM: raw.existingHeightM ?? null,
+      zbaAmendment: zba,
       citations: raw.citations,
     });
 
@@ -491,6 +501,7 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
       envelope,
       existingHeightM: raw.existingHeightM ?? null,
       blockTallestHeightM: raw.blockTallestHeightM ?? null,
+      zbaAmendment: zba,
       placardText: placard.text,
       citations: placard.citations,
       dataTimestamp,

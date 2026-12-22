@@ -10,6 +10,7 @@ import type {
   LookupResult,
   NeighbourhoodSummary,
   SearchResult,
+  ZbaAmendment,
   ZoningFacts,
 } from '../src/types/civic.js';
 
@@ -301,6 +302,96 @@ function findBlockTallestHeightM(lng: number, lat: number): number | null {
   } catch {
     return null;
   }
+}
+
+interface RawZbaRecord {
+  app: string;
+  addr: string;
+  date: string;
+  status: string;
+  statusGroup: 'approved' | 'closed' | 'active';
+  storeys: number | null;
+  heightM: number | null;
+  heightExplicit: boolean;
+  lng: number;
+  lat: number;
+  url: string;
+  desc: string;
+}
+
+let cachedZbaRecords: RawZbaRecord[] | null = null;
+
+function getZbaRecords(): RawZbaRecord[] {
+  if (cachedZbaRecords) return cachedZbaRecords;
+  const zbaPath = path.join(DATA_DIR, 'zba-index.json');
+  if (!fs.existsSync(zbaPath)) {
+    cachedZbaRecords = [];
+    return cachedZbaRecords;
+  }
+  try {
+    const parsed = JSON.parse(fs.readFileSync(zbaPath, 'utf8')) as {
+      records?: RawZbaRecord[];
+    };
+    cachedZbaRecords = Array.isArray(parsed.records) ? parsed.records : [];
+  } catch {
+    cachedZbaRecords = [];
+  }
+  return cachedZbaRecords;
+}
+
+function findNearestZba(lng: number, lat: number, maxDistM = 55): ZbaAmendment | null {
+  const records = getZbaRecords();
+  if (!records.length) return null;
+
+  const cosLat = Math.cos((43.6532 * Math.PI) / 180);
+  const rank = (g: RawZbaRecord['statusGroup']) =>
+    g === 'approved' ? 0 : g === 'closed' ? 1 : 2;
+
+  let best: RawZbaRecord | null = null;
+  let bestDist = Infinity;
+
+  for (const r of records) {
+    const dx = (r.lng - lng) * 111320 * cosLat;
+    if (Math.abs(dx) > maxDistM) continue;
+    const dy = (r.lat - lat) * 110540;
+    if (Math.abs(dy) > maxDistM) continue;
+    const dist = Math.hypot(dx, dy);
+    if (dist > maxDistM) continue;
+
+    if (!best) {
+      best = r;
+      bestDist = dist;
+      continue;
+    }
+    // Prefer closest match; break near-ties (within 18m) by approval status then recency
+    if (dist < bestDist - 18) {
+      best = r;
+      bestDist = dist;
+    } else if (Math.abs(dist - bestDist) <= 18) {
+      if (
+        rank(r.statusGroup) < rank(best.statusGroup) ||
+        (rank(r.statusGroup) === rank(best.statusGroup) && r.date > best.date)
+      ) {
+        best = r;
+        bestDist = dist;
+      }
+    }
+  }
+
+  if (!best) return null;
+  return {
+    applicationNumber: best.app,
+    address: best.addr,
+    dateSubmitted: best.date,
+    status: best.status,
+    statusGroup: best.statusGroup,
+    storeys: best.storeys,
+    heightM: best.heightM,
+    heightExplicit: best.heightExplicit,
+    url: best.url,
+    distanceM: Math.round(bestDist),
+    description: best.desc,
+  };
 }
 
 function makeDefaultParcelFootprint(lng: number, lat: number): GeoJSON.Polygon {
@@ -635,6 +726,7 @@ export function lookupPoint(lat: number, lng: number): LookupResult {
   const existingHeightM =
     bldg?.heightM && bldg.heightM > 1 ? Math.round(bldg.heightM) : null;
   const blockTallestHeightM = findBlockTallestHeightM(lng, lat);
+  const zbaAmendment = findNearestZba(lng, lat);
 
   return {
     kind: 'parcel',
@@ -647,6 +739,7 @@ export function lookupPoint(lat: number, lng: number): LookupResult {
     envelope,
     existingHeightM,
     blockTallestHeightM,
+    zbaAmendment,
     placardText,
     citations: buildCitations(citationKeys),
     dataTimestamp,

@@ -291,6 +291,64 @@ export function ZoningPlacard({
               </section>
             )}
 
+            {!isBoundaryCase && result.zbaAmendment && (
+              <section className="placard-section">
+                <h3 className="placard-section-title">
+                  {result.zbaAmendment.statusGroup === 'approved'
+                    ? 'Approved Zoning Amendment'
+                    : result.zbaAmendment.statusGroup === 'closed'
+                      ? 'Closed Zoning Amendment (OZ)'
+                      : 'Active Zoning Amendment (OZ)'}
+                </h3>
+                <dl className="fact-list">
+                  <div className="fact-row">
+                    <dt className="fact-key">Address</dt>
+                    <dd className="fact-value">{result.zbaAmendment.address}</dd>
+                  </div>
+                  {(result.zbaAmendment.storeys !== null ||
+                    result.zbaAmendment.heightM !== null) && (
+                    <div className="fact-row">
+                      <dt className="fact-key">Height</dt>
+                      <dd className="fact-value tabular-nums">
+                        {[
+                          result.zbaAmendment.storeys !== null
+                            ? `${result.zbaAmendment.storeys} st`
+                            : null,
+                          result.zbaAmendment.heightM !== null
+                            ? `${result.zbaAmendment.heightExplicit ? '' : '~'}${formatNumber(result.zbaAmendment.heightM, ' m')}`
+                            : null,
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </dd>
+                    </div>
+                  )}
+                  <div className="fact-row">
+                    <dt className="fact-key">Status</dt>
+                    <dd className="fact-value">{result.zbaAmendment.status}</dd>
+                  </div>
+                  <div className="fact-row">
+                    <dt className="fact-key">File</dt>
+                    <dd className="fact-value tabular-nums">
+                      {result.zbaAmendment.url ? (
+                        <a
+                          href={result.zbaAmendment.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="footnote-link"
+                          style={{ marginLeft: 0, fontSize: 'inherit', verticalAlign: 'baseline' }}
+                        >
+                          {result.zbaAmendment.applicationNumber}
+                        </a>
+                      ) : (
+                        result.zbaAmendment.applicationNumber
+                      )}
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+            )}
+
             {!isBoundaryCase && result.draftMtsa && (
               <section className="placard-section">
                 <h3 className="placard-section-title">Draft Transit-Area Rules (Dec 2026)</h3>

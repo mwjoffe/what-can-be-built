@@ -239,10 +239,19 @@ export function createEnvelopeLayers(options: {
   const labelLng = envelope.center[0] + 0.00022;
   const labelLat = envelope.center[1];
 
+  const existingH =
+    typeof selectedResult.existingHeightM === 'number' && selectedResult.existingHeightM > 0
+      ? Math.round(selectedResult.existingHeightM)
+      : null;
+
   if (inForceHeight > 0.5) {
+    const labelText =
+      existingH !== null && existingH > inForceHeight + 2
+        ? `${Math.round(inForceHeight)} m base (existing ${existingH} m)`
+        : `${Math.round(inForceHeight)} m in-force`;
     callouts.push({
       position: [labelLng, labelLat, baseZ + inForceHeight],
-      text: `${Math.round(inForceHeight)} m in-force`,
+      text: labelText,
       isDraft: false,
     });
   }

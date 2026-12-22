@@ -465,6 +465,7 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
       neighbourhood: raw.neighbourhood,
       zoning: resolvedZoning,
       draftMtsa,
+      existingHeightM: raw.existingHeightM ?? null,
       citations: raw.citations,
     });
 
@@ -488,6 +489,8 @@ app.get('/api/lookup', async (req: Request, res: Response) => {
       inForce: resolvedZoning.facts,
       draftMtsa,
       envelope,
+      existingHeightM: raw.existingHeightM ?? null,
+      blockTallestHeightM: raw.blockTallestHeightM ?? null,
       placardText: placard.text,
       citations: placard.citations,
       dataTimestamp,

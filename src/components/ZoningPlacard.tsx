@@ -203,7 +203,11 @@ export function ZoningPlacard({
                   {result.inForce.maxHeightM !== null && (
                     <div className="fact-row">
                       <dt className="fact-key">
-                        {result.inForce.exceptionNumber ? 'Base Height' : 'Max Height'}
+                        {result.inForce.exceptionNumber ||
+                        (typeof result.existingHeightM === 'number' &&
+                          result.existingHeightM > result.inForce.maxHeightM + 1.5)
+                          ? 'Base Overlay'
+                          : 'Max Height'}
                       </dt>
                       <dd className="fact-value tabular-nums">
                         {formatNumber(result.inForce.maxHeightM, ' m')}
@@ -213,6 +217,16 @@ export function ZoningPlacard({
                       </dd>
                     </div>
                   )}
+                  {typeof result.existingHeightM === 'number' &&
+                    result.inForce.maxHeightM !== null &&
+                    result.existingHeightM > result.inForce.maxHeightM + 1.5 && (
+                      <div className="fact-row">
+                        <dt className="fact-key">Existing Massing</dt>
+                        <dd className="fact-value tabular-nums">
+                          {formatNumber(result.existingHeightM, ' m')} (exceeds base overlay)
+                        </dd>
+                      </div>
+                    )}
                   {typeof result.existingHeightM === 'number' && result.existingHeightM > 0 && (
                     <div className="fact-row">
                       <dt className="fact-key">Height Scale</dt>

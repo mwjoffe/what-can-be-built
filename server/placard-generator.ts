@@ -245,6 +245,15 @@ function buildParcelPlacard(
         ? `; site-specific exception ${formatExceptionCode(zoning.facts.exceptionNumber)} may modify these limits`
         : '';
       sentences.push(`In-force rules permit ${joined}${exceptionClause}.`);
+      if (
+        typeof input.existingHeightM === 'number' &&
+        zoning.facts.maxHeightM !== null &&
+        input.existingHeightM > zoning.facts.maxHeightM + 1.5
+      ) {
+        sentences.push(
+          `The existing 2026 building (${formatNumber(Math.round(input.existingHeightM))} m) exceeds this base overlay (${formatNumber(zoning.facts.maxHeightM)} m), indicating a legal non-conforming form, site-specific exception, or Council/OLT zoning amendment not yet reflected in the City's base GIS map.`
+        );
+      }
     } else if (zoning.isNonDevelopable) {
       sentences.push(
         `This designation restricts general residential and commercial development to infrastructure or utility uses${zoning.facts.exceptionNumber ? ` under exception ${formatExceptionCode(zoning.facts.exceptionNumber)}` : ''}.`

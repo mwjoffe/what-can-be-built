@@ -395,20 +395,33 @@ function findNearestZba(lng: number, lat: number, maxDistM = 55): ZbaAmendment |
 }
 
 function makeDefaultParcelFootprint(lng: number, lat: number): GeoJSON.Polygon {
-  // ~18m x 22m urban lot footprint centered on clicked point
-  const dLng = 0.00011;
-  const dLat = 0.0001;
+  // ~18m x 22m urban lot footprint aligned to Toronto's historic Concession grid
+  // (~16.5° counterclockwise from true East/North; e.g. Queen, Gerrard, Bloor, Yonge, Marjory).
+  const halfW = 9; // metres along E-W street axis
+  const halfD = 11; // metres along N-S avenue axis
+  const theta = (16.5 * Math.PI) / 180;
+  const cosT = Math.cos(theta);
+  const sinT = Math.sin(theta);
+  const mPerDegLng = 111320 * Math.cos((lat * Math.PI) / 180);
+  const mPerDegLat = 110540;
+
+  const toLngLat = (u: number, v: number): [number, number] => {
+    const eastM = u * cosT - v * sinT;
+    const northM = u * sinT + v * cosT;
+    return [
+      Number((lng + eastM / mPerDegLng).toFixed(6)),
+      Number((lat + northM / mPerDegLat).toFixed(6)),
+    ];
+  };
+
+  const c1 = toLngLat(-halfW, -halfD);
+  const c2 = toLngLat(halfW, -halfD);
+  const c3 = toLngLat(halfW, halfD);
+  const c4 = toLngLat(-halfW, halfD);
+
   return {
     type: 'Polygon',
-    coordinates: [
-      [
-        [Number((lng - dLng).toFixed(6)), Number((lat - dLat).toFixed(6))],
-        [Number((lng + dLng).toFixed(6)), Number((lat - dLat).toFixed(6))],
-        [Number((lng + dLng).toFixed(6)), Number((lat + dLat).toFixed(6))],
-        [Number((lng - dLng).toFixed(6)), Number((lat + dLat).toFixed(6))],
-        [Number((lng - dLng).toFixed(6)), Number((lat - dLat).toFixed(6))],
-      ],
-    ],
+    coordinates: [[c1, c2, c3, c4, c1]],
   };
 }
 

@@ -244,11 +244,12 @@ export function createEnvelopeLayers(options: {
       ? Math.round(selectedResult.existingHeightM)
       : null;
 
+  const inForceSt = Math.max(1, Math.round(inForceHeight / 3.3));
   if (inForceHeight > 0.5) {
     const labelText =
       existingH !== null && existingH > inForceHeight + 2
-        ? `${Math.round(inForceHeight)} m base (existing ${existingH} m)`
-        : `${Math.round(inForceHeight)} m in-force`;
+        ? `${Math.round(inForceHeight)} m (${inForceSt} st) base · built ${existingH} m`
+        : `${Math.round(inForceHeight)} m (${inForceSt} st) in-force`;
     callouts.push({
       position: [labelLng, labelLat, baseZ + inForceHeight],
       text: labelText,
@@ -256,9 +257,14 @@ export function createEnvelopeLayers(options: {
     });
   }
   if (draftHeight !== null && draftHeight > inForceHeight + 1.5) {
+    const draftSt =
+      selectedResult.draftMtsa?.draftMaxStoreys &&
+      Math.abs((selectedResult.draftMtsa.draftMaxHeightM ?? 0) - draftHeight) < 3
+        ? selectedResult.draftMtsa.draftMaxStoreys
+        : Math.max(1, Math.round((draftHeight - 1.4) / 3.1));
     callouts.push({
       position: [labelLng, labelLat, baseZ + draftHeight],
-      text: `${Math.round(draftHeight)} m draft`,
+      text: `${Math.round(draftHeight)} m (${draftSt} st) draft`,
       isDraft: true,
     });
   }
@@ -277,16 +283,17 @@ export function createEnvelopeLayers(options: {
         getText: (d) => d.text,
         getSize: 10.5,
         getColor: (d) =>
-          d.isDraft ? [158, 63, 29, 235] : [82, 68, 56, 240],
+          d.isDraft ? [158, 63, 29, 240] : [82, 68, 56, 245],
         getTextAnchor: 'start',
         getAlignmentBaseline: 'center',
-        getPixelOffset: [8, 0],
+        getPixelOffset: [10, 0],
         fontFamily: 'Inter, "IBM Plex Sans", -apple-system, sans-serif',
         fontWeight: 600,
         fontSettings: { sdf: true },
         outlineWidth: 3,
-        outlineColor: [250, 249, 247, 235],
+        outlineColor: [250, 249, 247, 245],
         characterSet: 'auto',
+        parameters: { depthCompare: 'always' },
       })
     );
   }

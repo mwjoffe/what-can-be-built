@@ -108,13 +108,47 @@ export function ZoningPlacard({
   const envelopeCaption = (() => {
     if (!result?.envelope) return null;
     const inForce = formatNumber(result.envelope.inForceHeightM, ' m');
-    if (
+    const inForceSt =
+      result.inForce?.maxStoreys ?? Math.max(1, Math.round(result.envelope.inForceHeightM / 3.3));
+    const hasDraft =
       result.envelope.draftHeightM !== null &&
-      result.envelope.draftHeightM > result.envelope.inForceHeightM
-    ) {
-      return `In-force ${inForce} · Draft ${formatNumber(result.envelope.draftHeightM, ' m')}`;
+      result.envelope.draftHeightM > result.envelope.inForceHeightM;
+    if (hasDraft && result.envelope.draftHeightM !== null) {
+      const draftSt =
+        result.draftMtsa?.draftMaxStoreys ??
+        Math.max(1, Math.round((result.envelope.draftHeightM - 1.4) / 3.1));
+      return (
+        <>
+          <span
+            style={{
+              display: 'inline-block',
+              width: 7,
+              height: 7,
+              borderRadius: 2,
+              background: 'rgba(200, 90, 50, 0.72)',
+              marginRight: 4,
+              verticalAlign: 'middle',
+            }}
+          />
+          {`In-force ${inForce} (${inForceSt} st)`}
+          <span style={{ margin: '0 5px', opacity: 0.5 }}>·</span>
+          <span
+            style={{
+              display: 'inline-block',
+              width: 7,
+              height: 7,
+              borderRadius: 2,
+              background: 'rgba(216, 124, 88, 0.45)',
+              border: '1px solid rgba(158, 63, 29, 0.6)',
+              marginRight: 4,
+              verticalAlign: 'middle',
+            }}
+          />
+          {`Draft ${formatNumber(result.envelope.draftHeightM, ' m')} (${draftSt} st)`}
+        </>
+      );
     }
-    return `In-force ${inForce}`;
+    return `In-force ${inForce} (${inForceSt} st)`;
   })();
 
   return (
